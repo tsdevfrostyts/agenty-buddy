@@ -1,4 +1,4 @@
-# Dot Buddy
+# Agenty Buddy
 
 <a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — DevFrosty'ye destek ol" width="180"></a>
 
@@ -25,7 +25,7 @@ Claude Code, Grok Build (Agent SDK/bot dahil), Gemini CLI, Copilot, Codex ve di�
 
 1. Depoyu klonla veya indir.
 2. Kullandığın ajan platformunun desteklediği beceri yükleme yöntemine göre `SKILL.md` ve yanındaki `references/`, `agents/`, `examples/` klasörlerini birlikte içeren beceriyi ekle.
-3. Örneğin: `$dot-buddy ile Android uygulamamın profil ekranını düzenle.`
+3. Örneğin: `$agenty-buddy ile Android uygulamamın profil ekranını düzenle.`
 4. Modelini seç, proje ve hedefi belirt. Platform destekliyorsa ajan gerçek araçları kullanarak devam eder.
 
 [Skill dosyası](SKILL.md) · [Uygulama](references/application.md) · [Web tasarım](references/web-design.md) · [Model seçimi](references/model-routing.md) · [Örnekler](examples/scenarios.md)

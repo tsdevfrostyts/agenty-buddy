@@ -1,4 +1,4 @@
-# Dot Buddy
+# Agenty Buddy
 
 <a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — support DevFrosty" width="180"></a>
 
@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [Türkçe](README.tr.md)
 
-Dot Buddy is an independent, cross-provider, open-source **Agent Skill** by DevFrosty. It routes a development request into Application, Web Design, or Mixed work, offers a model choice when supported, and guides implementation, testing, review, and delivery. It is not an official OpenAI product or a model-switching plugin.
+Agenty Buddy is an independent, cross-provider, open-source **Agent Skill** by DevFrosty. It routes a development request into Application, Web Design, or Mixed work, offers a model choice when supported, and guides implementation, testing, review, and delivery. It is not an official OpenAI product or a model-switching plugin.
 
 ## Categories
 
@@ -19,17 +19,17 @@ Dot Buddy is an independent, cross-provider, open-source **Agent Skill** by DevF
 
 ## Cross-agent support
 
-Use Dot Buddy with Claude Code, Grok Build (including the Agent SDK/bot), Gemini CLI, Copilot, Codex and other compatible agents. The core is vendor-neutral. For plain Grok chat, ChatGPT/Dot or a custom bot, attach or paste the [standalone prompt](PORTABLE-PROMPT.md). Native loading and model switches depend on the host; see the [compatibility and installation guide](COMPATIBILITY.md) for exact documented paths and the offline exporter.
+Use Agenty Buddy with Claude Code, Grok Build (including the Agent SDK/bot), Gemini CLI, Copilot, Codex and other compatible agents. The core is vendor-neutral. For plain Grok chat, ChatGPT/Dot or a custom bot, attach or paste the [standalone prompt](PORTABLE-PROMPT.md). Native loading and model switches depend on the host; see the [compatibility and installation guide](COMPATIBILITY.md) for exact documented paths and the offline exporter.
 
 ## The model picker
 
-When a compatible host genuinely supports both models, Dot Buddy suggests **GPT-6.2 Sol**, **GPT-6.2 Astra**, or **Auto** before substantial work. Sol is a suggested choice for focused tasks; Astra is suggested for complex work and reviews. A user's explicit choice takes precedence. The host may provide native selection, subagent delegation, or neither. The skill does not unlock models, create a subscription, bypass tool permissions, or guarantee a particular model or independent review.
+When a compatible host genuinely supports both models, Agenty Buddy suggests **GPT-6.2 Sol**, **GPT-6.2 Astra**, or **Auto** before substantial work. Sol is a suggested choice for focused tasks; Astra is suggested for complex work and reviews. A user's explicit choice takes precedence. The host may provide native selection, subagent delegation, or neither. The skill does not unlock models, create a subscription, bypass tool permissions, or guarantee a particular model or independent review.
 
 ## Getting started
 
 1. Clone the repository or download its source.
 2. In a compatible Agent Skills host, import or copy the repository's skill folder (containing `SKILL.md`, `references/`, `agents/`, and `examples/`) into its supported skill location. Use your host's documented installation flow. If a host only accepts prompt documents, provide the entrypoint and relevant reference files together.
-3. Invoke the skill according to that host, for example: `Use $dot-buddy to improve my Android app's profile screen.`
+3. Invoke the skill according to that host, for example: `Use $agenty-buddy to improve my Android app's profile screen.`
 4. Choose an actually available model if asked, then provide your target project and goal.
 
 No installation script, API key, extra dependency, or network connection is required to **read** the Markdown skill. Actual task execution depends on the selected host and its permissions. Dot compatibility depends on the agent host supporting user-provided skills; this repository is not automatically installed in anyone's assistant.

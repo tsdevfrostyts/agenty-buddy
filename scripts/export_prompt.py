@@ -25,7 +25,7 @@ def render(category: str = "all") -> str:
     # host does not need network/file access. Replace resource links with titles.
     main = re.sub(r"\[([^\]]+)\]\((?:references|examples)/[^)]+\)", r"\1 (see included guidance where applicable)", main)
     parts = [
-        "# Dot Buddy — standalone instruction bundle",
+        "# Agenty Buddy — standalone instruction bundle",
         "Use this public guide for the requested development task. Follow the executing host's actual capabilities and permissions. Do not fetch other resources solely to load this guide.",
         f"Export category: {category}. Select the real requested category and apply the corresponding checklist.",
         main.strip(),

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Dot Buddy"
+  display_name: "Agenty Buddy"
   short_description: "Application and web design workflows with model choice"
-  default_prompt: "Use $dot-buddy to classify my development request, offer a supported Sol/Astra choice, and deliver a verified result."
+  default_prompt: "Use $agenty-buddy to classify my development request, offer a supported Sol/Astra choice, and deliver a verified result."

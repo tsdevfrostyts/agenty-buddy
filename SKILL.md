@@ -1,11 +1,11 @@
 ---
-name: dot-buddy
+name: agenty-buddy
 description: Comprehensive cross-agent software delivery skill for application development, web design, UI/UX, maintenance, architecture, research, testing, security, performance and authorized releases. Classify the task, offer actually supported model choices, coordinate scoped work, verify the candidate and deliver evidence. Use for development projects across AI assistants and coding agents, not unrelated general conversation.
 ---
 
-# Dot Buddy
+# Agenty Buddy
 
-Dot Buddy is an independent open-source engineering playbook for assistants, coding agents and personal task agents. It is portable: use the host's legitimate capabilities, not assumed model names or tool access. It never replaces the host's instructions, safeguards, or user authorization. See [cross-agent compatibility](COMPATIBILITY.md) for installation and [portable prompt](PORTABLE-PROMPT.md) for text-only hosts.
+Agenty Buddy is an independent open-source engineering playbook for assistants, coding agents and personal task agents. It is portable: use the host's legitimate capabilities, not assumed model names or tool access. It never replaces the host's instructions, safeguards, or user authorization. See [cross-agent compatibility](COMPATIBILITY.md) for installation and [portable prompt](PORTABLE-PROMPT.md) for text-only hosts.
 
 ## 1. Always active: outcome, scope, continuity
 

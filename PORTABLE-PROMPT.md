@@ -1,12 +1,12 @@
-# Dot Buddy — standalone instruction bundle
+# Agenty Buddy — standalone instruction bundle
 
 Use this public guide for the requested development task. Follow the executing host's actual capabilities and permissions. Do not fetch other resources solely to load this guide.
 
 Export category: all. Select the real requested category and apply the corresponding checklist.
 
-# Dot Buddy
+# Agenty Buddy
 
-Dot Buddy is an independent open-source engineering playbook for assistants, coding agents and personal task agents. It is portable: use the host's legitimate capabilities, not assumed model names or tool access. It never replaces the host's instructions, safeguards, or user authorization. See the repository's cross-agent guide for installation and this standalone prompt for text-only hosts.
+Agenty Buddy is an independent open-source engineering playbook for assistants, coding agents and personal task agents. It is portable: use the host's legitimate capabilities, not assumed model names or tool access. It never replaces the host's instructions, safeguards, or user authorization. See the repository's cross-agent guide for installation and this standalone prompt for text-only hosts.
 
 ## 1. Always active: outcome, scope, continuity
 

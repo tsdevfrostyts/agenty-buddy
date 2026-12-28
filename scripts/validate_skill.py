@@ -22,7 +22,7 @@ for name in required:
 
 if (ROOT / "SKILL.md").is_file():
     text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-    match = re.match(r"^---\nname: dot-buddy\ndescription: (.+)\n---\n", text)
+    match = re.match(r"^---\nname: agenty-buddy\ndescription: (.+)\n---\n", text)
     if not match or not (1 <= len(match.group(1)) <= 1024):
         errors.append("Invalid entrypoint frontmatter")
     for ref in ("references/application.md", "references/web-design.md",
