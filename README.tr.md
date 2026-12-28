@@ -26,14 +26,16 @@ Claude Code, Grok Build (Agent SDK/bot dahil), Gemini CLI, Copilot, Codex ve di�
 Node.js 20 veya üzeri gerekiyor. GitHub Release içindeki npm arşivinden kurulum için npm hesabı veya npm registry yayını gerekmiyor.
 
 ```sh
-npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy list
-npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent claude --scope project
+npx --yes --allow-remote=root --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy list
+npx --yes --allow-remote=root --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent claude --scope project
 ```
+
+npm 12 sürümünde doğrudan HTTPS arşivleri varsayılan olarak engellenir; `--allow-remote=root` yalnız bu komuta izin verir. npm 11 veya öncesinde bu seçeneği kaldırabilirsin. Alternatif olarak sürümden TGZ dosyasını indirip `npx --yes --package=./agenty-buddy-1.0.0.tgz -- agenty-buddy list` çalıştır. Kalıcı npm ayarını değiştirmene gerek yok.
 
 Kalıcı kullanım:
 
 ```sh
-npm install --global https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz
+npm install --global --allow-remote=root https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz
 agenty-buddy install --agent codex --scope user
 agenty-buddy prompt
 ```

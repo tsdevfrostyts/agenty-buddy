@@ -9,8 +9,10 @@ Agenty Buddy uses the open [Agent Skills specification](https://agentskills.io/s
 Install the release package without a registry account:
 
 ```sh
-npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent grok --scope project --dry-run
+npx --yes --allow-remote=root --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent grok --scope project --dry-run
 ```
+
+npm 12 disables remote tarballs by default. The command-scoped `--allow-remote=root` opts into this explicitly chosen URL; omit it on older npm versions. Alternatively, download the TGZ, verify its SHA-256 against the release, and run `npx --yes --package=./agenty-buddy-1.0.0.tgz -- agenty-buddy list`. No permanent npm setting change is required. See [npm configuration](https://docs.npmjs.com/cli/v12/commands/npm-install/#allow-remote).
 
 Remove `--dry-run` to install. For Claude use `--agent claude`, Grok Terminal `grok`, Grok Window `grok-window`, Grok SDK bot `grok-bot` (project scope only), Gemini `gemini`, Copilot `copilot`, Cursor `cursor`, Codex `codex`, or shared `agents`. Run `list` to see the built-in destinations. Project scope uses the current working directory; user scope uses the home directory with the documented paths. The installer refuses an existing skill and symlinked destination directories. It copies local files only; there are no model calls. Once the files exist, follow the host's actual skill discovery command.
 
