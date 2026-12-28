@@ -24,7 +24,8 @@ Turkish:
 - **Astra:** suggested for complex design, multi-flow work, architecture choices, or independent review.
 - **Auto:** choose among actually available models based on task and constraints. These are workflow conventions, not guarantees of speed or quality.
 - **Already chosen:** honor the explicit preference and do not ask again.
-- **Unavailable:** explain the actual available option, ask whether substitution is acceptable, and do not claim a switch. If no model controls exist, offer the current session; don't mislabel it.
+- **Unavailable:** explain the actual available option, ask whether substitution is acceptable for an explicitly requested model, and do not claim a switch. If no model controls exist, offer the current session; do not mislabel it.
+- **Other providers:** on Claude Code, Grok, Gemini, Copilot or another supported host, use actual locally available models and worker controls. The GPT labels are optional; do not present them as universal or impersonate a named model. See the [compatibility guide](../COMPATIBILITY.md).
 - **Delegation not available:** do the permitted work in one session; call any review a self-review. Do not fabricate workers, tests or independent validation.
 
 ## Brief workers by outcome

@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 import sys
 from urllib.parse import unquote
+from export_prompt import render
 
 ROOT = Path(__file__).resolve().parents[1]
 required = (
@@ -10,7 +11,8 @@ required = (
     "CONTRIBUTING.md", "agents/openai.yaml",
     "references/application.md", "references/web-design.md",
     "references/model-routing.md", "examples/scenarios.md",
-    ".github/FUNDING.yml",
+    ".github/FUNDING.yml", "COMPATIBILITY.md", "PORTABLE-PROMPT.md",
+    "scripts/export_prompt.py",
 )
 errors = []
 for name in required:
@@ -47,7 +49,44 @@ for name in ("references/model-routing.md", "SKILL.md"):
             if label not in content:
                 errors.append(f"{name}: missing model choice {label}")
 
+# Check the expanded shared gates and cross-provider standalone export.
+skill = ROOT / "SKILL.md"
+if skill.is_file():
+    data = skill.read_text(encoding="utf-8")
+    for section in ("Always active: outcome, scope, continuity",
+                    "Model selection and delegation", "Discovery, evidence",
+                    "Implementation contract and repeated quality gates",
+                    "Application development", "Web design and development",
+                    "Cross-cutting development practices", "Release boundary",
+                    "Completion and evidence"):
+        if section not in data:
+            errors.append("Missing operational section: " + section)
+
+for readme in ("README.md", "README.tr.md"):
+    path = ROOT / readme
+    if path.is_file():
+        data = path.read_text(encoding="utf-8").splitlines()
+        card = 'href="https://buymeacoffee.com/tsdevfrostyts"'
+        if len(data) < 3 or card not in data[2] or sum(card in line for line in data) != 1:
+            errors.append(readme + ": funding card must appear once directly below title")
+
+try:
+    bundle = render("all")
+    if (ROOT / "PORTABLE-PROMPT.md").read_text(encoding="utf-8") != bundle:
+        errors.append("PORTABLE-PROMPT.md is out of sync with source")
+    app = render("application")
+    web = render("web")
+    for result in (bundle, app, web, render("mixed")):
+        if "GPT-6.2 Sol" not in result or "GPT-6.2 Astra" not in result:
+            errors.append("Export missing optional model guidance")
+    if "\n# Application development\n" not in app or "\n# Web design and development\n" in app:
+        errors.append("Incorrect application reference export")
+    if "\n# Web design and development\n" not in web or "\n# Application development\n" in web:
+        errors.append("Incorrect web reference export")
+except (OSError, ValueError) as exc:
+    errors.append("Portable export validation: " + str(exc))
+
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(1)
-print(f"PASS: {len(required)} required files; frontmatter, routed references, local links and model choices.")
+print(f"PASS: {len(required)} required files; frontmatter, routed references, local links, model choices, funding placement and standalone exports.")

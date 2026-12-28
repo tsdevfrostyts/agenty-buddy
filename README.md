@@ -1,10 +1,12 @@
 # Dot Buddy
 
+<a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — support DevFrosty" width="180"></a>
+
 **A portable development workflow for personal AI assistants and Dot-style agents.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [Türkçe](README.tr.md)
 
-Dot Buddy is an independent, open-source **Agent Skill** by DevFrosty. It routes a development request into Application, Web Design, or Mixed work, offers a model choice when supported, and guides implementation, testing, review, and delivery. It is not an official OpenAI product or a model-switching plugin.
+Dot Buddy is an independent, cross-provider, open-source **Agent Skill** by DevFrosty. It routes a development request into Application, Web Design, or Mixed work, offers a model choice when supported, and guides implementation, testing, review, and delivery. It is not an official OpenAI product or a model-switching plugin.
 
 ## Categories
 
@@ -14,6 +16,10 @@ Dot Buddy is an independent, open-source **Agent Skill** by DevFrosty. It routes
 | Web Design | Websites, UI/UX, layout, typography, responsive design, branding, accessibility, motion, SEO, privacy, deployment |
 | Mixed | Separately testable application and website deliverables |
 | Other | Normal workflow for requests outside the skill's scope |
+
+## Cross-agent support
+
+Use Dot Buddy with Claude Code, Grok Build (including the Agent SDK/bot), Gemini CLI, Copilot, Codex and other compatible agents. The core is vendor-neutral. For plain Grok chat, ChatGPT/Dot or a custom bot, attach or paste the [standalone prompt](PORTABLE-PROMPT.md). Native loading and model switches depend on the host; see the [compatibility and installation guide](COMPATIBILITY.md) for exact documented paths and the offline exporter.
 
 ## The model picker
 
@@ -30,18 +36,17 @@ No installation script, API key, extra dependency, or network connection is requ
 
 ## Repository structure
 
-- [SKILL.md](SKILL.md): routing, shared execution flow, and core acceptance gates
+- [SKILL.md](SKILL.md): comprehensive operating playbook, category checklists, and quality gates
 - [Application](references/application.md): native, desktop, application, API and CLI work
 - [Web Design](references/web-design.md): public interfaces, design, motion and delivery
 - [Model Routing](references/model-routing.md): supported-model selection and delegation prompts
 - [Scenarios](examples/scenarios.md): illustrative expected behavior
+- [Compatibility](COMPATIBILITY.md): native host installation and manual usage
+- [Portable prompt](PORTABLE-PROMPT.md): full self-contained instructions for text-only hosts
+- [Exporter](scripts/export_prompt.py): offline, category-selective bundle generation
 - [Validation](scripts/validate_skill.py): local structural checks and link validation
 - [Contributing](CONTRIBUTING.md): changes and review
 
 Run `python scripts/validate_skill.py` (Python 3.9+; standard library only) to verify package structure. This checks files and links, not actual model behavior.
-
-## Support development
-
-<a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — support DevFrosty" width="180"></a>
 
 [MIT License](LICENSE). Contributions and bug reports are welcome.

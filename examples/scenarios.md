@@ -13,6 +13,11 @@ These are illustrative prompts and expected decisions, not actual tool execution
 | Review candidate before release | Applicable route | Separate review only if supported | No changes/publication during review; exact revision and reproducible findings |
 | Push preview to main | Applicable route | Existing choice remains | Confirm approved diff, branch, output, production response; no unrelated changes |
 | Compare hosting plans, no deployment | Other | Current session or user-selected model | Research; no purchase or modifications |
+| Add a new feature in Claude Code | Application | Only offer host-supported models; no fake GPT picker | Load the skill and verify actual edits/builds, not merely instructions |
+| Use the complete prompt in Grok chat | Relevant route | Current model unless the interface supports a real choice | Text recommendations only if no filesystem or build access |
+| Refactor a complex API | Application / Maintenance | Deeper review when available | Authorization, error contracts, fixtures, regression and migration checks |
+| Diagnose slow scroll effect | Web design / Maintenance | Auto or current explicit choice | Profile equivalent scenarios and device, test reduced motion; no average-only FPS claim |
+| Recover interrupted project work | Relevant route | Keep existing choice when available | Check current revision and checkpoint; do not overwrite user edits |
 
 ## Example startup dialogue
 

@@ -1,0 +1,59 @@
+# Cross-agent compatibility
+
+Dot Buddy uses the open [Agent Skills specification](https://agentskills.io/specification): a directory named `dot-buddy` containing a YAML-frontmatter `SKILL.md` and related Markdown resources. It does not need a particular provider, API key, MCP connector, model or custom tool. The optional `agents/openai.yaml` is UI metadata for hosts that understand it; other hosts can ignore it.
+
+**Native loading, tool execution, subagents and model switching vary by host and version.** A compatible format is not proof that every product, account or plan implements it. No installation or model is automatically enabled by this repository.
+
+## Choose a native installation
+
+Clone or download the repository once, review its files, then copy the skill directory to **one** supported destination, named `dot-buddy`. Keep `SKILL.md`, `references/`, `examples/`, `COMPATIBILITY.md` and `PORTABLE-PROMPT.md` together. Copy the entire directory without its `.git` history if desired. Do not overwrite an existing skill without reviewing it. Project paths are relative to the target project; `~` is the user's home directory.
+
+| Host | Project / local destination | Invocation / verification |
+| --- | --- | --- |
+| Codex / Agent Skills-compatible OpenAI tools | `.agents/skills/dot-buddy/` or `~/.agents/skills/dot-buddy/` | Invoke `$dot-buddy` or select the skill in a host that exposes it. [Codex guidance](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex) |
+| Claude Code | `.claude/skills/dot-buddy/` or `~/.claude/skills/dot-buddy/` | `/dot-buddy` in a Claude Code session. [Official skills guide](https://code.claude.com/docs/en/skills) |
+| Grok Build Terminal | `.grok/skills/dot-buddy/` or `~/.grok/skills/dot-buddy/` | `/dot-buddy` or use its skill selector. [Official terminal skills guide](https://docs.grok.com/build/features/skills-plugins-marketplaces) |
+| Grok Build Agents Window | `.agents/skills/dot-buddy/` or `~/.agents/skills/dot-buddy/`; see host docs for other paths | Select the skill or use `/dot-buddy`. Cloud sync depends on settings and access. [Official agents window guide](https://docs.grok.com/build/agents-window/help/customization/skills) |
+| Grok Bot / Agent SDK | Put this folder inside your bot at `bot/skills/dot-buddy/` | Use the SDK's packaged skill discovery; keep sibling reference files. [Official SDK skills guide](https://docs.grok.com/build/agents-window/agent-sdk/reference/skills) |
+| Gemini CLI | `.gemini/skills/dot-buddy/` or `.agents/skills/dot-buddy/` | Run `/skills list` to confirm discovery; use documented reload/activation. [Official Gemini CLI guide](https://geminicli.com/docs/cli/skills/) |
+| GitHub Copilot (supported agents/CLI) | `.github/skills/dot-buddy/` or `.agents/skills/dot-buddy/` | Use the host skill discovery/invocation mechanism. [Official Copilot guide](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) |
+| Cursor and other Agent Skills-compatible hosts | Use their documented skill directory | Confirm skill discovery and invocation using host documentation. [Cursor skills overview](https://cursor.com/changelog/2-4) |
+
+Example for Claude Code (run from the desired project, only when that skill directory is not already present):
+
+```sh
+git clone --depth 1 https://github.com/tsdevfrostyts/dot-buddy.git .claude/skills/dot-buddy
+```
+
+For a compatible Grok Build Terminal project, substitute `.grok/skills/dot-buddy`; for a compatible Codex/Gemini/Copilot project, `.agents/skills/dot-buddy` is a shared convention in the documentation above. Do not assume all cloud-hosted sessions can see local personal files. Follow the host's sync/import process if one exists. Review the relevant host permissions instead of disabling safeguards.
+
+## Plain chat, Grok chat, ChatGPT / Dot, custom bots, and other APIs
+
+If an agent does not expose native skill folders, use [PORTABLE-PROMPT.md](PORTABLE-PROMPT.md). It contains the entrypoint, category references, and scenario examples together, with no file-reading dependency.
+
+1. Attach the prompt file or paste its contents into a new task conversation, saved instructions, or your own authorized API instruction message, **if that host supports that mode**. If the platform supports only a short prompt, choose a category using the offline exporter below.
+2. Add your task, target environment and constraints. For example: "Use the Dot Buddy guide to improve my app's settings screen. Keep it in preview."
+3. Ask the agent to state the selected category and available execution capabilities. It should offer only genuine model choices/permissions and distinguish recommendations from actions.
+4. Provide only necessary project files. Never give a code agent secrets through a public prompt. A plain chat can advise and produce suggested patches but cannot build, operate a browser, spawn workers or publish unless the host actually grants those facilities.
+
+For a custom Grok API bot, include the exported text as the appropriate instruction message if supported by the integration's API; select an actual Grok model rather than a GPT model alias. See [Grok API text generation](https://docs.grok.com/developers/model-capabilities/text/generate-text). The same method works with other providers that accept instruction text. Do not send private project data to a new provider without authorization. Follow current API docs; no key or paid call is required by Dot Buddy itself.
+
+## Offline category export
+
+The default committed `PORTABLE-PROMPT.md` contains all categories. Generate a smaller context locally if needed, without model calls or dependencies:
+
+```sh
+python scripts/export_prompt.py --category application --output application-prompt.md
+python scripts/export_prompt.py --category web --output web-prompt.md
+python scripts/export_prompt.py --category mixed --output mixed-prompt.md
+```
+
+The exporter chooses reference sections; the main skill keeps the complete architecture and gates for continuity. The model selection stays provider-neutral: **GPT-6.2 Sol / Astra** are offered only if the executing host actually exposes them; otherwise choose real host models or operate in the current session. The skill does not unlock models.
+
+## Smoke check
+
+- Confirm the host recognizes `dot-buddy` (when using a native installation).
+- Give it a mixed application/website request and check the separate acceptance criteria.
+- Request an unavailable model and verify it claims neither an imaginary switch nor imaginary worker.
+- Ask for advice only and confirm it does not treat that as authorization to deploy.
+- Run the local validator after editing this repository. This package is structurally validated against the common format; native runtime installation and model switching require testing in each host and are not asserted merely from documentation.

@@ -1,5 +1,7 @@
 # Dot Buddy
 
+<a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — DevFrosty'ye destek ol" width="180"></a>
+
 [English](README.md) · [MIT Lisansı](LICENSE)
 
 DevFrosty tarafından hazırlanan bağımsız, açık kaynak ajan beceri paketi. Dot tarzı kişisel ajanlara uygulama geliştirme ve web tasarım görevlerinde doğru kategori seçimi, model tercihi, kapsamlı test ve teslim süreci sunar. Resmî OpenAI ürünü değildir.
@@ -10,6 +12,10 @@ DevFrosty tarafından hazırlanan bağımsız, açık kaynak ajan beceri paketi.
 - **Web Design / Web Tasarım:** web siteleri, UI/UX, renk ve tipografi, responsive tasarım, erişilebilirlik, animasyon, SEO, gizlilik ve yayınlama.
 - **Mixed / Karma:** uygulama ve siteyi ayrı test edilebilir çıktılara ayırır.
 - **Other / Diğer:** uzmanlık dışındaki görevlerde normal ajan akışına döner.
+
+## Diğer ajanlarla kullanım
+
+Claude Code, Grok Build (Agent SDK/bot dahil), Gemini CLI, Copilot, Codex ve diğer uyumlu ajanlarda aynı skill dosyası kullanılabilir. Grok sohbeti, ChatGPT/Dot ve özel botlarda beceri yükleme desteği yoksa [tek dosyalık promptu](PORTABLE-PROMPT.md) yükle veya yapıştır. [Uyumluluk ve kurulum rehberi](COMPATIBILITY.md) gerçek platform yollarını ve çevrimdışı prompt üreticisini açıklar. Model seçimi platformun gerçekten sunduğu modellerle sınırlıdır.
 
 ## Ajan seçimi
 
@@ -25,7 +31,3 @@ DevFrosty tarafından hazırlanan bağımsız, açık kaynak ajan beceri paketi.
 [Skill dosyası](SKILL.md) · [Uygulama](references/application.md) · [Web tasarım](references/web-design.md) · [Model seçimi](references/model-routing.md) · [Örnekler](examples/scenarios.md)
 
 Yapısal doğrulama: `python scripts/validate_skill.py` (Python 3.9+, ek kütüphane yok). Bu kontrol gerçek model çağrısını veya uygulama çalışmasını ispatlamaz.
-
-## Destek
-
-<a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — DevFrosty'ye destek ol" width="180"></a>
