@@ -1,0 +1,47 @@
+# Dot Buddy
+
+**A portable development workflow for personal AI assistants and Dot-style agents.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [Türkçe](README.tr.md)
+
+Dot Buddy is an independent, open-source **Agent Skill** by DevFrosty. It routes a development request into Application, Web Design, or Mixed work, offers a model choice when supported, and guides implementation, testing, review, and delivery. It is not an official OpenAI product or a model-switching plugin.
+
+## Categories
+
+| Category | Applies to |
+| --- | --- |
+| Application | Android, iOS, desktop, web applications, PWA, CLI, APIs, bots, data, security, performance, packaging |
+| Web Design | Websites, UI/UX, layout, typography, responsive design, branding, accessibility, motion, SEO, privacy, deployment |
+| Mixed | Separately testable application and website deliverables |
+| Other | Normal workflow for requests outside the skill's scope |
+
+## The model picker
+
+When a compatible host genuinely supports both models, Dot Buddy suggests **GPT-6.2 Sol**, **GPT-6.2 Astra**, or **Auto** before substantial work. Sol is a suggested choice for focused tasks; Astra is suggested for complex work and reviews. A user's explicit choice takes precedence. The host may provide native selection, subagent delegation, or neither. The skill does not unlock models, create a subscription, bypass tool permissions, or guarantee a particular model or independent review.
+
+## Getting started
+
+1. Clone the repository or download its source.
+2. In a compatible Agent Skills host, import or copy the repository's skill folder (containing `SKILL.md`, `references/`, `agents/`, and `examples/`) into its supported skill location. Use your host's documented installation flow. If a host only accepts prompt documents, provide the entrypoint and relevant reference files together.
+3. Invoke the skill according to that host, for example: `Use $dot-buddy to improve my Android app's profile screen.`
+4. Choose an actually available model if asked, then provide your target project and goal.
+
+No installation script, API key, extra dependency, or network connection is required to **read** the Markdown skill. Actual task execution depends on the selected host and its permissions. Dot compatibility depends on the agent host supporting user-provided skills; this repository is not automatically installed in anyone's assistant.
+
+## Repository structure
+
+- [SKILL.md](SKILL.md): routing, shared execution flow, and core acceptance gates
+- [Application](references/application.md): native, desktop, application, API and CLI work
+- [Web Design](references/web-design.md): public interfaces, design, motion and delivery
+- [Model Routing](references/model-routing.md): supported-model selection and delegation prompts
+- [Scenarios](examples/scenarios.md): illustrative expected behavior
+- [Validation](scripts/validate_skill.py): local structural checks and link validation
+- [Contributing](CONTRIBUTING.md): changes and review
+
+Run `python scripts/validate_skill.py` (Python 3.9+; standard library only) to verify package structure. This checks files and links, not actual model behavior.
+
+## Support development
+
+<a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — support DevFrosty" width="180"></a>
+
+[MIT License](LICENSE). Contributions and bug reports are welcome.

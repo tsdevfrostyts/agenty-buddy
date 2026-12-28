@@ -1,0 +1,31 @@
+# Dot Buddy
+
+[English](README.md) · [MIT Lisansı](LICENSE)
+
+DevFrosty tarafından hazırlanan bağımsız, açık kaynak ajan beceri paketi. Dot tarzı kişisel ajanlara uygulama geliştirme ve web tasarım görevlerinde doğru kategori seçimi, model tercihi, kapsamlı test ve teslim süreci sunar. Resmî OpenAI ürünü değildir.
+
+## Kategoriler
+
+- **Application / Uygulama:** Android, iOS, masaüstü, web uygulamaları, PWA, CLI, bot, API, veri yönetimi, güvenlik, performans ve sürüm.
+- **Web Design / Web Tasarım:** web siteleri, UI/UX, renk ve tipografi, responsive tasarım, erişilebilirlik, animasyon, SEO, gizlilik ve yayınlama.
+- **Mixed / Karma:** uygulama ve siteyi ayrı test edilebilir çıktılara ayırır.
+- **Other / Diğer:** uzmanlık dışındaki görevlerde normal ajan akışına döner.
+
+## Ajan seçimi
+
+İki model gerçekten mevcutsa kapsamlı bir görevde kullanıcıya **GPT-6.2 Sol**, **GPT-6.2 Astra** ve **Otomatik** seçenekleri sunulur. Kullanıcı seçim yaptıysa tekrar sorulmaz. Sol odaklı işlerde, Astra daha karmaşık işlerde önerilir. Bu bir performans garantisi değildir. Model ya da alt ajan seçimi desteklenmiyorsa ajan bunu açıkça belirtir; sahte seçim sunmaz. Skill tek başına model veya harici API erişimi sağlamaz.
+
+## Kullanım
+
+1. Depoyu klonla veya indir.
+2. Kullandığın ajan platformunun desteklediği beceri yükleme yöntemine göre `SKILL.md` ve yanındaki `references/`, `agents/`, `examples/` klasörlerini birlikte içeren beceriyi ekle.
+3. Örneğin: `$dot-buddy ile Android uygulamamın profil ekranını düzenle.`
+4. Modelini seç, proje ve hedefi belirt. Platform destekliyorsa ajan gerçek araçları kullanarak devam eder.
+
+[Skill dosyası](SKILL.md) · [Uygulama](references/application.md) · [Web tasarım](references/web-design.md) · [Model seçimi](references/model-routing.md) · [Örnekler](examples/scenarios.md)
+
+Yapısal doğrulama: `python scripts/validate_skill.py` (Python 3.9+, ek kütüphane yok). Bu kontrol gerçek model çağrısını veya uygulama çalışmasını ispatlamaz.
+
+## Destek
+
+<a href="https://buymeacoffee.com/tsdevfrostyts"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee — DevFrosty'ye destek ol" width="180"></a>
