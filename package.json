@@ -1,0 +1,56 @@
+{
+  "name": "agenty-buddy",
+  "version": "1.0.0",
+  "description": "Portable Agent Skill and explicit installer for application development, web design, model routing and evidence-based delivery.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agenty-buddy": "bin/agenty-buddy.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "COMPATIBILITY.md",
+    "PORTABLE-PROMPT.md",
+    "README.tr.md",
+    "CONTRIBUTING.md",
+    "agents/",
+    "references/",
+    "examples/",
+    "scripts/export_prompt.py",
+    ".github/FUNDING.yml",
+    "scripts/validate_skill.py",
+    "CHANGELOG.md",
+    "test/cli.test.mjs"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs",
+    "validate": "node --test test/cli.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tsdevfrostyts/agenty-buddy.git"
+  },
+  "homepage": "https://github.com/tsdevfrostyts/agenty-buddy#readme",
+  "bugs": {
+    "url": "https://github.com/tsdevfrostyts/agenty-buddy/issues"
+  },
+  "funding": {
+    "type": "custom",
+    "url": "https://buymeacoffee.com/tsdevfrostyts"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "grok",
+    "gemini",
+    "copilot",
+    "skill",
+    "web-design",
+    "application-development"
+  ]
+}

@@ -1,1 +1,2 @@
 PORTABLE-PROMPT.md text eol=lf
+bin/*.mjs text eol=lf

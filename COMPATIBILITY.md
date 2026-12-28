@@ -4,6 +4,16 @@ Agenty Buddy uses the open [Agent Skills specification](https://agentskills.io/s
 
 **Native loading, tool execution, subagents and model switching vary by host and version.** A compatible format is not proof that every product, account or plan implements it. No installation or model is automatically enabled by this repository.
 
+## Optional Node CLI
+
+Install the release package without a registry account:
+
+```sh
+npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent grok --scope project --dry-run
+```
+
+Remove `--dry-run` to install. For Claude use `--agent claude`, Grok Terminal `grok`, Grok Window `grok-window`, Grok SDK bot `grok-bot` (project scope only), Gemini `gemini`, Copilot `copilot`, Cursor `cursor`, Codex `codex`, or shared `agents`. Run `list` to see the built-in destinations. Project scope uses the current working directory; user scope uses the home directory with the documented paths. The installer refuses an existing skill and symlinked destination directories. It copies local files only; there are no model calls. Once the files exist, follow the host's actual skill discovery command.
+
 ## Choose a native installation
 
 Clone or download the repository once, review its files, then copy the skill directory to **one** supported destination, named `agenty-buddy`. Keep `SKILL.md`, `references/`, `examples/`, `COMPATIBILITY.md` and `PORTABLE-PROMPT.md` together. Copy the entire directory without its `.git` history if desired. Do not overwrite an existing skill without reviewing it. Project paths are relative to the target project; `~` is the user's home directory.

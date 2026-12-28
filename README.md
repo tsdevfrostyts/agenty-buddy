@@ -25,6 +25,27 @@ Use Agenty Buddy with Claude Code, Grok Build (including the Agent SDK/bot), Gem
 
 When a compatible host genuinely supports both models, Agenty Buddy suggests **GPT-6.2 Sol**, **GPT-6.2 Astra**, or **Auto** before substantial work. Sol is a suggested choice for focused tasks; Astra is suggested for complex work and reviews. A user's explicit choice takes precedence. The host may provide native selection, subagent delegation, or neither. The skill does not unlock models, create a subscription, bypass tool permissions, or guarantee a particular model or independent review.
 
+## Install via npm or npx (v1.0.0)
+
+Install from the published GitHub release tarball with Node.js 20 or newer. No npm account or registry publication is required for this route.
+
+```sh
+npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy list
+npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent claude --scope project
+```
+
+For repeated use:
+
+```sh
+npm install --global https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz
+agenty-buddy install --agent codex --scope user
+agenty-buddy prompt
+```
+
+Use `--dry-run` to preview the target, and see [all agent choices](COMPATIBILITY.md). The CLI copies only packaged skill files and refuses an existing destination; it does not change model settings, execute a model, or install into any agent automatically. Package-name-only commands such as `npx agenty-buddy` require a separate npm registry publication; use the verified release URL until that exists.
+
+[Download release ZIP or npm tarball](https://github.com/tsdevfrostyts/agenty-buddy/releases/tag/v1.0.0)
+
 ## Getting started
 
 1. Clone the repository or download its source.
@@ -32,7 +53,7 @@ When a compatible host genuinely supports both models, Agenty Buddy suggests **G
 3. Invoke the skill according to that host, for example: `Use $agenty-buddy to improve my Android app's profile screen.`
 4. Choose an actually available model if asked, then provide your target project and goal.
 
-No installation script, API key, extra dependency, or network connection is required to **read** the Markdown skill. Actual task execution depends on the selected host and its permissions. Dot compatibility depends on the agent host supporting user-provided skills; this repository is not automatically installed in anyone's assistant.
+No API key, extra dependency, or network connection is required to **read** the Markdown skill. The optional Node CLI installs it from a release package. Actual task execution depends on the selected host and its permissions. Dot compatibility depends on the agent host supporting user-provided skills; this repository is not automatically installed in anyone's assistant.
 
 ## Repository structure
 

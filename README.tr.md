@@ -21,6 +21,27 @@ Claude Code, Grok Build (Agent SDK/bot dahil), Gemini CLI, Copilot, Codex ve di�
 
 İki model gerçekten mevcutsa kapsamlı bir görevde kullanıcıya **GPT-6.2 Sol**, **GPT-6.2 Astra** ve **Otomatik** seçenekleri sunulur. Kullanıcı seçim yaptıysa tekrar sorulmaz. Sol odaklı işlerde, Astra daha karmaşık işlerde önerilir. Bu bir performans garantisi değildir. Model ya da alt ajan seçimi desteklenmiyorsa ajan bunu açıkça belirtir; sahte seçim sunmaz. Skill tek başına model veya harici API erişimi sağlamaz.
 
+## npm / npx ile kurulum (v1.0.0)
+
+Node.js 20 veya üzeri gerekiyor. GitHub Release içindeki npm arşivinden kurulum için npm hesabı veya npm registry yayını gerekmiyor.
+
+```sh
+npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy list
+npx --yes --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent claude --scope project
+```
+
+Kalıcı kullanım:
+
+```sh
+npm install --global https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz
+agenty-buddy install --agent codex --scope user
+agenty-buddy prompt
+```
+
+`--dry-run` hedef klasörü dosya yazmadan gösterir; CLI var olan skill'lerin üzerine yazmaz. [Uyumlu ajanları ve kurulum seçeneklerini gör](COMPATIBILITY.md). Yalnız paket adıyla `npx agenty-buddy` çalıştırmak için npm registry yayını ayrıca gerekir; şimdilik sürüm bağlantısı kullanılır.
+
+[ZIP ve npm paketi indir](https://github.com/tsdevfrostyts/agenty-buddy/releases/tag/v1.0.0)
+
 ## Kullanım
 
 1. Depoyu klonla veya indir.
