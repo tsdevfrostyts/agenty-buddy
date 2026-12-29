@@ -17,7 +17,7 @@ const fixture = (t) => {
 };
 test('version, list, help, and portable prompt work without installation', t => {
   const dir = fixture(t);
-  assert.equal(run(dir, ['--version']).stdout.trim(), '1.0.0');
+  assert.equal(run(dir, ['--version']).stdout.trim(), '1.1.0');
   assert.match(run(dir, ['list']).stdout, /grok-bot: bot\/skills\/agenty-buddy/);
   assert.match(run(dir, ['--help']).stdout, /--dry-run/);
   assert.equal(run(dir, ['prompt']).stdout, readFileSync(join(root, 'PORTABLE-PROMPT.md'), 'utf8'));
@@ -34,7 +34,7 @@ for (const [agent, base] of Object.entries({
     assert.equal(r.status, 0, r.stderr);
     const installed = join(dir, base, 'agenty-buddy');
     for (const name of ['SKILL.md','PORTABLE-PROMPT.md','references/application.md',
-      'agents/openai.yaml','examples/scenarios.md','scripts/export_prompt.py']) {
+      'agents/openai.yaml','examples/scenarios.md','scripts/export_prompt.py','LIBRARY.md','library/catalog.json']) {
       assert.deepEqual(readFileSync(join(installed,name)), readFileSync(join(root,name)));
     }
   });

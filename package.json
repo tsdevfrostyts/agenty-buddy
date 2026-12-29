@@ -1,7 +1,7 @@
 {
   "name": "agenty-buddy",
-  "version": "1.0.0",
-  "description": "Portable Agent Skill and explicit installer for application development, web design, model routing and evidence-based delivery.",
+  "version": "1.1.0",
+  "description": "Portable Agent Skill, task-based skill library, and explicit skill installer for multiple agent hosts.",
   "license": "MIT",
   "type": "module",
   "bin": {
@@ -24,11 +24,14 @@
     ".github/FUNDING.yml",
     "scripts/validate_skill.py",
     "CHANGELOG.md",
-    "test/cli.test.mjs"
+    "test/cli.test.mjs",
+    "LIBRARY.md",
+    "library/",
+    "test/library.test.mjs"
   ],
   "scripts": {
-    "test": "node --test test/cli.test.mjs",
-    "validate": "node --test test/cli.test.mjs"
+    "test": "node --test test/cli.test.mjs test/library.test.mjs",
+    "validate": "node --test test/cli.test.mjs test/library.test.mjs"
   },
   "repository": {
     "type": "git",

@@ -1,0 +1,1330 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-29",
+  "categories": [
+    "accessibility",
+    "api",
+    "application",
+    "architecture",
+    "backend",
+    "data",
+    "database",
+    "debugging",
+    "deployment",
+    "design",
+    "documentation",
+    "git",
+    "integration",
+    "maintenance",
+    "mobile",
+    "motion",
+    "performance",
+    "privacy",
+    "release",
+    "research",
+    "review",
+    "security",
+    "seo",
+    "skills",
+    "testing",
+    "web"
+  ],
+  "entries": [
+    {
+      "id": "agenty-motion-accessibility",
+      "kind": "bundled",
+      "skillName": "agenty-motion-accessibility",
+      "title": "Motion and accessibility",
+      "description": "Design and verify accessible motion for controls, galleries, menus and same-page transitions. Use when an interaction jumps, replays unexpectedly, ignores reduced motion or loses focus.",
+      "categories": [
+        "web",
+        "application",
+        "design",
+        "motion",
+        "accessibility"
+      ],
+      "keywords": [
+        "animation",
+        "motion",
+        "transition",
+        "animasyon",
+        "hareket",
+        "sliding pill",
+        "gallery",
+        "galeri",
+        "reduced motion",
+        "focus"
+      ],
+      "path": "library/bundled/agenty-motion-accessibility",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-motion-accessibility",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-responsive-browser-qa",
+      "kind": "bundled",
+      "skillName": "agenty-responsive-browser-qa",
+      "title": "Responsive browser QA",
+      "description": "Diagnose responsive layout, navigation and content regressions in rendered websites or browser products, including long labels, zoom and narrow viewport failures.",
+      "categories": [
+        "web",
+        "application",
+        "testing",
+        "accessibility",
+        "debugging"
+      ],
+      "keywords": [
+        "responsive",
+        "viewport",
+        "overflow",
+        "layout",
+        "responsive tasarım",
+        "kayma",
+        "mobile",
+        "mobil",
+        "browser",
+        "tarayıcı",
+        "zoom",
+        "playwright"
+      ],
+      "path": "library/bundled/agenty-responsive-browser-qa",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-responsive-browser-qa",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-mobile-lifecycle",
+      "kind": "bundled",
+      "skillName": "agenty-mobile-lifecycle",
+      "title": "Mobile lifecycle and performance",
+      "description": "Verify mobile application state, lifecycle recovery and perceived performance across backgrounding, interruption, restart and constrained devices.",
+      "categories": [
+        "application",
+        "mobile",
+        "testing",
+        "performance",
+        "accessibility"
+      ],
+      "keywords": [
+        "android",
+        "ios",
+        "kotlin",
+        "compose",
+        "swift",
+        "mobile",
+        "mobil",
+        "lifecycle",
+        "fps",
+        "startup",
+        "recomposition",
+        "background",
+        "offline"
+      ],
+      "path": "library/bundled/agenty-mobile-lifecycle",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-mobile-lifecycle",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-debugging-evidence",
+      "kind": "bundled",
+      "skillName": "agenty-debugging-evidence",
+      "title": "Debugging with evidence",
+      "description": "Turn a reported software defect into a reproducible case, discriminating diagnosis and narrowly verified repair.",
+      "categories": [
+        "web",
+        "application",
+        "testing",
+        "debugging",
+        "maintenance"
+      ],
+      "keywords": [
+        "bug",
+        "debug",
+        "error",
+        "crash",
+        "hata",
+        "sorun",
+        "bozuk",
+        "regression",
+        "failure",
+        "repair"
+      ],
+      "path": "library/bundled/agenty-debugging-evidence",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-debugging-evidence",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-release-readiness",
+      "kind": "bundled",
+      "skillName": "agenty-release-readiness",
+      "title": "Release readiness and recovery",
+      "description": "Prepare and verify an authorized software release, artifact identity, contents, environment separation and realistic recovery.",
+      "categories": [
+        "application",
+        "web",
+        "deployment",
+        "release",
+        "testing",
+        "git"
+      ],
+      "keywords": [
+        "release",
+        "publish",
+        "deploy",
+        "npm",
+        "npx",
+        "zip",
+        "artifact",
+        "main",
+        "canlı",
+        "yayın",
+        "rollback",
+        "version"
+      ],
+      "path": "library/bundled/agenty-release-readiness",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-release-readiness",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-privacy-review",
+      "kind": "bundled",
+      "skillName": "agenty-privacy-review",
+      "title": "Privacy and access review",
+      "description": "Review feature data handling and access boundaries using source inspection, synthetic records and authorized defensive checks.",
+      "categories": [
+        "application",
+        "web",
+        "privacy",
+        "security",
+        "testing"
+      ],
+      "keywords": [
+        "privacy",
+        "consent",
+        "analytics",
+        "cookie",
+        "gizlilik",
+        "izin",
+        "authorization",
+        "access",
+        "auth",
+        "security",
+        "kvkk",
+        "policy"
+      ],
+      "path": "library/bundled/agenty-privacy-review",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-privacy-review",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-design-system",
+      "kind": "bundled",
+      "skillName": "agenty-design-system",
+      "title": "Design system and component audit",
+      "description": "Create or audit a coherent design system for UI changes, reusable tokens, semantic component states and brand-specific hierarchy.",
+      "categories": [
+        "web",
+        "application",
+        "design",
+        "accessibility"
+      ],
+      "keywords": [
+        "design",
+        "ui",
+        "ux",
+        "brand",
+        "branding",
+        "typography",
+        "font",
+        "color",
+        "renk",
+        "tasarım",
+        "component",
+        "60-30-10",
+        "bento"
+      ],
+      "path": "library/bundled/agenty-design-system",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-design-system",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-seo-validation",
+      "kind": "bundled",
+      "skillName": "agenty-seo-validation",
+      "title": "Search discovery and metadata validation",
+      "description": "Validate public web search readiness, canonical routing, sitemap, robots, favicon and social metadata using actual deployed responses.",
+      "categories": [
+        "web",
+        "seo",
+        "testing",
+        "deployment"
+      ],
+      "keywords": [
+        "seo",
+        "sitemap",
+        "robots",
+        "canonical",
+        "hreflang",
+        "favicon",
+        "indexing",
+        "search console",
+        "arama",
+        "dizin",
+        "google",
+        "bing"
+      ],
+      "path": "library/bundled/agenty-seo-validation",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-seo-validation",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-api-contract",
+      "kind": "bundled",
+      "skillName": "agenty-api-contract",
+      "title": "API contract and integration review",
+      "description": "Design, test or review API and bot integrations with versioned contracts, authentication boundaries, retries and failure-handling fixtures.",
+      "categories": [
+        "application",
+        "web",
+        "api",
+        "backend",
+        "integration",
+        "testing",
+        "security"
+      ],
+      "keywords": [
+        "api",
+        "rest",
+        "graphql",
+        "webhook",
+        "bot",
+        "oauth",
+        "rate limit",
+        "integration",
+        "entegrasyon",
+        "endpoint",
+        "auth"
+      ],
+      "path": "library/bundled/agenty-api-contract",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-api-contract",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-database-migrations",
+      "kind": "bundled",
+      "skillName": "agenty-database-migrations",
+      "title": "Database migration safety",
+      "description": "Plan and test schema changes, data migration, indexes, backups and rollback with populated fixtures and explicit recovery boundaries.",
+      "categories": [
+        "application",
+        "backend",
+        "data",
+        "database",
+        "testing",
+        "security",
+        "release"
+      ],
+      "keywords": [
+        "database",
+        "sql",
+        "postgres",
+        "supabase",
+        "schema",
+        "migration",
+        "index",
+        "veritabanı",
+        "veri",
+        "backup",
+        "rollback",
+        "firestore"
+      ],
+      "path": "library/bundled/agenty-database-migrations",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-database-migrations",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-localization-content",
+      "kind": "bundled",
+      "skillName": "agenty-localization-content",
+      "title": "Localization and content integrity",
+      "description": "Review translations, text overflow, semantic content, factual claims and locale-specific navigation across web or application interfaces.",
+      "categories": [
+        "web",
+        "application",
+        "documentation",
+        "design",
+        "accessibility",
+        "testing"
+      ],
+      "keywords": [
+        "localization",
+        "i18n",
+        "translation",
+        "language",
+        "çeviri",
+        "dil",
+        "metin",
+        "content",
+        "copy",
+        "locales",
+        "typo"
+      ],
+      "path": "library/bundled/agenty-localization-content",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-localization-content",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "agenty-review-gate",
+      "kind": "bundled",
+      "skillName": "agenty-review-gate",
+      "title": "Independent review and acceptance",
+      "description": "Perform evidence-based independent review of a candidate commit or artifact against user requirements, regressions, risk and product usability.",
+      "categories": [
+        "application",
+        "web",
+        "testing",
+        "git",
+        "review",
+        "architecture"
+      ],
+      "keywords": [
+        "review",
+        "audit",
+        "analyzer",
+        "qa",
+        "juri",
+        "analiz",
+        "inceleme",
+        "test",
+        "regression",
+        "diff",
+        "commit"
+      ],
+      "path": "library/bundled/agenty-review-gate",
+      "license": "MIT",
+      "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-review-gate",
+      "note": "Install from the bundled offline package; no external dependency."
+    },
+    {
+      "id": "cloudflare-web-perf",
+      "kind": "upstream",
+      "skillName": "web-perf",
+      "title": "Web performance",
+      "description": "Diagnose slow page loads, layout shifts and sluggish interaction.",
+      "categories": [
+        "web",
+        "performance",
+        "testing"
+      ],
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "web vital",
+        "fps",
+        "slow",
+        "performans",
+        "yavaş"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/web-perf",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Review the actual target environment and browser evidence."
+    },
+    {
+      "id": "cloudflare-workers-best-practices",
+      "kind": "upstream",
+      "skillName": "workers-best-practices",
+      "title": "Cloudflare Workers best practices",
+      "description": "Review existing Worker request handling and configuration.",
+      "categories": [
+        "web",
+        "backend",
+        "deployment",
+        "architecture"
+      ],
+      "keywords": [
+        "workers",
+        "cloudflare",
+        "worker",
+        "edge"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/workers-best-practices",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-best-practices/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Cloudflare Worker projects only."
+    },
+    {
+      "id": "cloudflare-wrangler",
+      "kind": "upstream",
+      "skillName": "wrangler",
+      "title": "Wrangler",
+      "description": "Preview or deploy an existing Wrangler-configured project.",
+      "categories": [
+        "web",
+        "deployment",
+        "release"
+      ],
+      "keywords": [
+        "wrangler",
+        "cloudflare",
+        "deploy",
+        "yayın"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/wrangler",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/wrangler/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Deployment requires separately authorized Cloudflare access."
+    },
+    {
+      "id": "cloudflare-durable-objects",
+      "kind": "upstream",
+      "skillName": "durable-objects",
+      "title": "Durable Objects",
+      "description": "Coordinate persistent room/session state.",
+      "categories": [
+        "application",
+        "backend",
+        "database",
+        "architecture"
+      ],
+      "keywords": [
+        "durable objects",
+        "cloudflare",
+        "state",
+        "session"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/durable-objects",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Verify Cloudflare platform and plan."
+    },
+    {
+      "id": "cloudflare-agents-sdk",
+      "kind": "upstream",
+      "skillName": "agents-sdk",
+      "title": "Cloudflare Agents SDK",
+      "description": "Build stateful Cloudflare Agents SDK apps.",
+      "categories": [
+        "application",
+        "backend",
+        "api",
+        "integration"
+      ],
+      "keywords": [
+        "agents sdk",
+        "cloudflare agents",
+        "agent",
+        "stateful"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/agents-sdk",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/agents-sdk/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Cloudflare Agents SDK projects, not generic agent hosts."
+    },
+    {
+      "id": "cloudflare-platform",
+      "kind": "upstream",
+      "skillName": "cloudflare",
+      "title": "Cloudflare platform",
+      "description": "Select appropriate Cloudflare services for an existing project.",
+      "categories": [
+        "web",
+        "architecture",
+        "deployment"
+      ],
+      "keywords": [
+        "cloudflare",
+        "hosting",
+        "workers",
+        "pages",
+        "dns"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/cloudflare",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Check actual service access and pricing before changes."
+    },
+    {
+      "id": "cloudflare-one",
+      "kind": "upstream",
+      "skillName": "cloudflare-one",
+      "title": "Cloudflare One",
+      "description": "Review or configure access policies for a private preview.",
+      "categories": [
+        "web",
+        "security",
+        "privacy",
+        "deployment"
+      ],
+      "keywords": [
+        "zero trust",
+        "access",
+        "cloudflare one",
+        "private preview",
+        "erişim"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/cloudflare-one",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-one/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Do not change access grants without user authorization."
+    },
+    {
+      "id": "cloudflare-email-service",
+      "kind": "upstream",
+      "skillName": "cloudflare-email-service",
+      "title": "Cloudflare email service",
+      "description": "Implement authorized email routing or delivery integrations.",
+      "categories": [
+        "application",
+        "backend",
+        "integration",
+        "api"
+      ],
+      "keywords": [
+        "email",
+        "mail",
+        "cloudflare email",
+        "routing",
+        "eposta"
+      ],
+      "repo": "cloudflare/skills",
+      "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "path": "skills/cloudflare-email-service",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-email-service/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
+      "note": "Do not send mail or change DNS/routing without scope."
+    },
+    {
+      "id": "anthropic-frontend-design",
+      "kind": "upstream",
+      "skillName": "frontend-design",
+      "title": "Frontend design",
+      "description": "Develop distinctive interfaces suited to the subject rather than generic templates.",
+      "categories": [
+        "web",
+        "design",
+        "accessibility"
+      ],
+      "keywords": [
+        "frontend",
+        "design",
+        "ui",
+        "ux",
+        "tasarım",
+        "layout",
+        "typography"
+      ],
+      "repo": "anthropics/skills",
+      "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "path": "skills/frontend-design",
+      "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/LICENSE.txt",
+      "note": "Use the current project's brand; do not assume Claude tooling is installed."
+    },
+    {
+      "id": "anthropic-webapp-testing",
+      "kind": "upstream",
+      "skillName": "webapp-testing",
+      "title": "Web app testing",
+      "description": "Reproduce local UI regressions in Playwright.",
+      "categories": [
+        "web",
+        "application",
+        "testing",
+        "debugging"
+      ],
+      "keywords": [
+        "webapp",
+        "playwright",
+        "browser",
+        "test",
+        "tarayıcı",
+        "ui qa"
+      ],
+      "repo": "anthropics/skills",
+      "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "path": "skills/webapp-testing",
+      "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/LICENSE.txt",
+      "note": "Requires the testing environment and Playwright tools."
+    },
+    {
+      "id": "anthropic-web-artifacts-builder",
+      "kind": "upstream",
+      "skillName": "web-artifacts-builder",
+      "title": "Web artifacts builder",
+      "description": "Prototype multi-view interactive HTML artifacts.",
+      "categories": [
+        "web",
+        "design",
+        "application"
+      ],
+      "keywords": [
+        "artifact",
+        "prototype",
+        "html",
+        "interactive",
+        "prototip"
+      ],
+      "repo": "anthropics/skills",
+      "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "path": "skills/web-artifacts-builder",
+      "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder/LICENSE.txt",
+      "note": "Upstream targets Claude artifacts; adapt only when compatible."
+    },
+    {
+      "id": "anthropic-brand-guidelines",
+      "kind": "upstream",
+      "skillName": "brand-guidelines",
+      "title": "Anthropic brand guidelines",
+      "description": "Use Anthropic's own brand colors/type only when requested.",
+      "categories": [
+        "design",
+        "documentation"
+      ],
+      "keywords": [
+        "anthropic brand",
+        "anthropic branding",
+        "claude brand"
+      ],
+      "repo": "anthropics/skills",
+      "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "path": "skills/brand-guidelines",
+      "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/LICENSE.txt",
+      "note": "Brand-specific, not generic brand guidance; avoid reusing another brand."
+    },
+    {
+      "id": "marketing-seo-audit",
+      "kind": "upstream",
+      "skillName": "seo-audit",
+      "title": "SEO audit",
+      "description": "Investigate indexing, canonical URLs and search visibility.",
+      "categories": [
+        "web",
+        "seo",
+        "research"
+      ],
+      "keywords": [
+        "seo",
+        "canonical",
+        "index",
+        "sitemap",
+        "arama",
+        "google"
+      ],
+      "repo": "coreyhaines31/marketingskills",
+      "ref": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "path": "skills/seo-audit",
+      "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE",
+      "note": "Verify live primary evidence and avoid claiming rankings."
+    },
+    {
+      "id": "vercel-react-best-practices",
+      "kind": "upstream",
+      "skillName": "vercel-react-best-practices",
+      "title": "React best practices",
+      "description": "Review React/Next.js rendering and data-fetching bottlenecks.",
+      "categories": [
+        "web",
+        "application",
+        "performance",
+        "architecture"
+      ],
+      "keywords": [
+        "react",
+        "next.js",
+        "nextjs",
+        "render",
+        "performance",
+        "data fetching"
+      ],
+      "repo": "vercel-labs/agent-skills",
+      "ref": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-best-practices",
+      "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md",
+      "license": "MIT (upstream declaration)",
+      "licenseUrl": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/README.md#license",
+      "note": "For actual React/Next.js projects."
+    },
+    {
+      "id": "vercel-composition-patterns",
+      "kind": "upstream",
+      "skillName": "vercel-composition-patterns",
+      "title": "Composition patterns",
+      "description": "Improve composable React components and reduce prop complexity.",
+      "categories": [
+        "web",
+        "application",
+        "architecture",
+        "design"
+      ],
+      "keywords": [
+        "react",
+        "composition",
+        "component",
+        "props",
+        "architecture"
+      ],
+      "repo": "vercel-labs/agent-skills",
+      "ref": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/composition-patterns",
+      "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md",
+      "license": "MIT (upstream declaration)",
+      "licenseUrl": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/README.md#license",
+      "note": "Framework-specific; preserve the project's stack."
+    },
+    {
+      "id": "impeccable",
+      "kind": "upstream",
+      "skillName": "impeccable",
+      "title": "Impeccable",
+      "description": "Polish hierarchy, interaction feedback, transitions and visual design.",
+      "categories": [
+        "web",
+        "design",
+        "motion",
+        "accessibility"
+      ],
+      "keywords": [
+        "impeccable",
+        "animation",
+        "motion",
+        "design",
+        "polish",
+        "animasyon",
+        "ui"
+      ],
+      "repo": "pbakaus/impeccable",
+      "ref": "5b8a57f563a217cdae9328ffe7adaae972be7b5c",
+      "path": ".agents/skills/impeccable",
+      "source": "https://github.com/pbakaus/impeccable/blob/5b8a57f563a217cdae9328ffe7adaae972be7b5c/.agents/skills/impeccable/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/pbakaus/impeccable/blob/5b8a57f563a217cdae9328ffe7adaae972be7b5c/LICENSE",
+      "note": "The upstream installer may provision tools/hooks. Inspect contents; never silently run installers."
+    },
+    {
+      "id": "vercel-web-design-guidelines",
+      "kind": "upstream",
+      "skillName": "web-design-guidelines",
+      "title": "Web design guidelines",
+      "description": "Review interface accessibility, keyboard behavior and UI consistency.",
+      "categories": [
+        "web",
+        "design",
+        "accessibility",
+        "testing"
+      ],
+      "keywords": [
+        "accessibility",
+        "wcag",
+        "keyboard",
+        "ui",
+        "design",
+        "erişilebilirlik"
+      ],
+      "repo": "vercel-labs/agent-skills",
+      "ref": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/web-design-guidelines",
+      "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md",
+      "license": "MIT (upstream declaration)",
+      "licenseUrl": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/README.md#license",
+      "note": "Review current source and actual rendered behavior."
+    },
+    {
+      "id": "android-testing-setup",
+      "kind": "upstream",
+      "skillName": "testing-setup",
+      "title": "Android testing setup",
+      "description": "Set up Android unit and UI test harnesses.",
+      "categories": [
+        "application",
+        "mobile",
+        "testing"
+      ],
+      "keywords": [
+        "android",
+        "kotlin",
+        "compose",
+        "testing",
+        "test",
+        "espresso",
+        "gradle"
+      ],
+      "repo": "android/skills",
+      "ref": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+      "path": "testing/testing-setup",
+      "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/testing/testing-setup/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
+      "note": "Requires the relevant Android SDK/build setup."
+    },
+    {
+      "id": "android-adaptive",
+      "kind": "upstream",
+      "skillName": "adaptive",
+      "title": "Adaptive Jetpack Compose",
+      "description": "Design for tablet, foldable and phone configurations.",
+      "categories": [
+        "application",
+        "mobile",
+        "design",
+        "accessibility"
+      ],
+      "keywords": [
+        "android",
+        "compose",
+        "adaptive",
+        "tablet",
+        "foldable",
+        "responsive",
+        "mobil"
+      ],
+      "repo": "android/skills",
+      "ref": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+      "path": "jetpack-compose/adaptive",
+      "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/adaptive/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
+      "note": "For Android Compose projects."
+    },
+    {
+      "id": "android-compose-performance",
+      "kind": "upstream",
+      "skillName": "jetpack-compose-performance",
+      "title": "Jetpack Compose performance",
+      "description": "Profile recomposition and scrolling jank.",
+      "categories": [
+        "application",
+        "mobile",
+        "performance",
+        "debugging"
+      ],
+      "keywords": [
+        "android",
+        "compose",
+        "fps",
+        "recomposition",
+        "jank",
+        "performans",
+        "kotlin"
+      ],
+      "repo": "android/skills",
+      "ref": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+      "path": "jetpack-compose/jetpack-compose-performance",
+      "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/jetpack-compose-performance/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
+      "note": "Compare equivalent variants/devices; avoid universal FPS claims."
+    },
+    {
+      "id": "android-anr-audit",
+      "kind": "upstream",
+      "skillName": "anr-audit-and-fix",
+      "title": "Android ANR audit",
+      "description": "Diagnose application-not-responding traces.",
+      "categories": [
+        "application",
+        "mobile",
+        "performance",
+        "debugging"
+      ],
+      "keywords": [
+        "android",
+        "anr",
+        "freeze",
+        "hang",
+        "donma",
+        "crash"
+      ],
+      "repo": "android/skills",
+      "ref": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+      "path": "performance/anr-audit-and-fix",
+      "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/performance/anr-audit-and-fix/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
+      "note": "Requires relevant traces and an authorized environment."
+    },
+    {
+      "id": "android-permissions",
+      "kind": "upstream",
+      "skillName": "android-permissions-security",
+      "title": "Android permissions security",
+      "description": "Review application manifest and exported component permissions.",
+      "categories": [
+        "application",
+        "mobile",
+        "security",
+        "privacy"
+      ],
+      "keywords": [
+        "android",
+        "manifest",
+        "permission",
+        "izin",
+        "exported",
+        "security"
+      ],
+      "repo": "android/skills",
+      "ref": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+      "path": "security/android-permissions-security",
+      "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/security/android-permissions-security/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
+      "note": "Defensive own-code review only."
+    },
+    {
+      "id": "supabase-postgres",
+      "kind": "upstream",
+      "skillName": "supabase-postgres-best-practices",
+      "title": "Supabase Postgres best practices",
+      "description": "Review SQL schemas, indexes and query planning.",
+      "categories": [
+        "application",
+        "backend",
+        "database",
+        "data",
+        "performance"
+      ],
+      "keywords": [
+        "supabase",
+        "postgres",
+        "sql",
+        "index",
+        "database",
+        "veritabanı"
+      ],
+      "repo": "supabase/agent-skills",
+      "ref": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "path": "skills/supabase-postgres-best-practices",
+      "source": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/LICENSE",
+      "note": "Test fixtures and migration safety; do not alter production without authorization."
+    },
+    {
+      "id": "supabase-platform",
+      "kind": "upstream",
+      "skillName": "supabase",
+      "title": "Supabase",
+      "description": "Work with Auth, Storage, Realtime or Edge Functions.",
+      "categories": [
+        "application",
+        "backend",
+        "api",
+        "database",
+        "integration",
+        "security"
+      ],
+      "keywords": [
+        "supabase",
+        "auth",
+        "storage",
+        "realtime",
+        "edge function",
+        "database"
+      ],
+      "repo": "supabase/agent-skills",
+      "ref": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "path": "skills/supabase",
+      "source": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/LICENSE",
+      "note": "Only authorized projects and environments."
+    },
+    {
+      "id": "superpowers-systematic-debugging",
+      "kind": "upstream",
+      "skillName": "systematic-debugging",
+      "title": "Systematic debugging",
+      "description": "Reproduce and establish cause before changing code.",
+      "categories": [
+        "application",
+        "web",
+        "debugging",
+        "testing",
+        "maintenance"
+      ],
+      "keywords": [
+        "debug",
+        "bug",
+        "hata",
+        "regression",
+        "root cause",
+        "crash"
+      ],
+      "repo": "obra/superpowers",
+      "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/systematic-debugging",
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+      "note": "Use provided fixtures; preserve unrelated work."
+    },
+    {
+      "id": "superpowers-tdd",
+      "kind": "upstream",
+      "skillName": "test-driven-development",
+      "title": "Test-driven development",
+      "description": "Create a failing regression/feature test before a repair.",
+      "categories": [
+        "application",
+        "web",
+        "testing",
+        "maintenance"
+      ],
+      "keywords": [
+        "tdd",
+        "test",
+        "red green",
+        "regression",
+        "unit test"
+      ],
+      "repo": "obra/superpowers",
+      "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/test-driven-development",
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+      "note": "Use when feasible; follow project tests and meaningful acceptance."
+    },
+    {
+      "id": "superpowers-code-review",
+      "kind": "upstream",
+      "skillName": "requesting-code-review",
+      "title": "Requesting code review",
+      "description": "Review implementation versus requirements before merge.",
+      "categories": [
+        "application",
+        "web",
+        "review",
+        "git",
+        "testing"
+      ],
+      "keywords": [
+        "review",
+        "pr",
+        "merge",
+        "analyzer",
+        "inceleme",
+        "git"
+      ],
+      "repo": "obra/superpowers",
+      "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/requesting-code-review",
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+      "note": "Independent reviewers only when actually available."
+    },
+    {
+      "id": "superpowers-git-worktrees",
+      "kind": "upstream",
+      "skillName": "using-git-worktrees",
+      "title": "Using Git worktrees",
+      "description": "Isolate concurrent work without switching a user's current branch.",
+      "categories": [
+        "application",
+        "web",
+        "git",
+        "architecture"
+      ],
+      "keywords": [
+        "git",
+        "worktree",
+        "branch",
+        "develop",
+        "parallel"
+      ],
+      "repo": "obra/superpowers",
+      "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/using-git-worktrees",
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+      "note": "Verify clean scope and preserve existing files."
+    },
+    {
+      "id": "superpowers-verification",
+      "kind": "upstream",
+      "skillName": "verification-before-completion",
+      "title": "Verification before completion",
+      "description": "Substantiate completion with fresh relevant checks.",
+      "categories": [
+        "application",
+        "web",
+        "testing",
+        "release",
+        "review"
+      ],
+      "keywords": [
+        "verification",
+        "test",
+        "completion",
+        "ci",
+        "release",
+        "verify",
+        "doğrulama"
+      ],
+      "repo": "obra/superpowers",
+      "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/verification-before-completion",
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+      "note": "Only claim checks actually run."
+    },
+    {
+      "id": "anthropic-mcp-builder",
+      "kind": "upstream",
+      "skillName": "mcp-builder",
+      "title": "MCP builder",
+      "description": "Design authorized service integrations through MCP tools.",
+      "categories": [
+        "application",
+        "api",
+        "integration",
+        "backend"
+      ],
+      "keywords": [
+        "mcp",
+        "connector",
+        "api",
+        "tool",
+        "integration",
+        "entegrasyon"
+      ],
+      "repo": "anthropics/skills",
+      "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "path": "skills/mcp-builder",
+      "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/LICENSE.txt",
+      "note": "Requires an actual service, scoped authentication and supported host."
+    },
+    {
+      "id": "anthropic-skill-creator",
+      "kind": "upstream",
+      "skillName": "skill-creator",
+      "title": "Skill creator",
+      "description": "Design and evaluate a reusable agent skill.",
+      "categories": [
+        "skills",
+        "documentation",
+        "research",
+        "architecture"
+      ],
+      "keywords": [
+        "skill",
+        "agent skill",
+        "skill.md",
+        "prompt",
+        "beceri",
+        "agent"
+      ],
+      "repo": "anthropics/skills",
+      "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "path": "skills/skill-creator",
+      "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/LICENSE.txt",
+      "note": "Do not disclose internal host instructions or unsupported capabilities."
+    },
+    {
+      "id": "copilot-api-breaking-changes",
+      "kind": "upstream",
+      "skillName": "api-breaking-change-detector",
+      "title": "API breaking change detector",
+      "description": "Review C# Web API and DTO changes against JS/TS consumers.",
+      "categories": [
+        "application",
+        "api",
+        "review",
+        "testing"
+      ],
+      "keywords": [
+        "c#",
+        "dotnet",
+        "dto",
+        "api breaking",
+        "typescript",
+        "javascript"
+      ],
+      "repo": "github/awesome-copilot",
+      "ref": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+      "path": "skills/api-breaking-change-detector",
+      "source": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/api-breaking-change-detector/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/LICENSE",
+      "note": "C# API and JavaScript/TypeScript consumer scope, not all languages."
+    },
+    {
+      "id": "copilot-architecture-blueprint",
+      "kind": "upstream",
+      "skillName": "architecture-blueprint-generator",
+      "title": "Architecture blueprint generator",
+      "description": "Map the existing architecture into useful maintainable documentation.",
+      "categories": [
+        "application",
+        "web",
+        "architecture",
+        "documentation",
+        "research"
+      ],
+      "keywords": [
+        "architecture",
+        "blueprint",
+        "diagram",
+        "codebase",
+        "mimari",
+        "documentation"
+      ],
+      "repo": "github/awesome-copilot",
+      "ref": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+      "path": "skills/architecture-blueprint-generator",
+      "source": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/architecture-blueprint-generator/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/LICENSE",
+      "note": "Ground the document in actual source and verified boundaries."
+    }
+  ]
+}

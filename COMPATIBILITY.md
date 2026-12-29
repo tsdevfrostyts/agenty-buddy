@@ -9,16 +9,16 @@ Agenty Buddy uses the open [Agent Skills specification](https://agentskills.io/s
 Install the release package without a registry account:
 
 ```sh
-npx --yes --allow-remote=root --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.0.0/agenty-buddy-1.0.0.tgz -- agenty-buddy install --agent grok --scope project --dry-run
+npx --yes --allow-remote=root --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.1.0/agenty-buddy-1.1.0.tgz -- agenty-buddy install --agent grok --scope project --dry-run
 ```
 
-npm 12 disables remote tarballs by default. The command-scoped `--allow-remote=root` opts into this explicitly chosen URL; omit it on older npm versions. Alternatively, download the TGZ, verify its SHA-256 against the release, and run `npx --yes --package=./agenty-buddy-1.0.0.tgz -- agenty-buddy list`. No permanent npm setting change is required. See [npm configuration](https://docs.npmjs.com/cli/v12/commands/npm-install/#allow-remote).
+npm 12 disables remote tarballs by default. The command-scoped `--allow-remote=root` opts into this explicitly chosen URL; omit it on older npm versions. Alternatively, download the TGZ, verify its SHA-256 against the release, and run `npx --yes --package=./agenty-buddy-1.1.0.tgz -- agenty-buddy list`. No permanent npm setting change is required. See [npm configuration](https://docs.npmjs.com/cli/v12/commands/npm-install/#allow-remote).
 
 Remove `--dry-run` to install. For Claude use `--agent claude`, Grok Terminal `grok`, Grok Window `grok-window`, Grok SDK bot `grok-bot` (project scope only), Gemini `gemini`, Copilot `copilot`, Cursor `cursor`, Codex `codex`, or shared `agents`. Run `list` to see the built-in destinations. Project scope uses the current working directory; user scope uses the home directory with the documented paths. The installer refuses an existing skill and symlinked destination directories. It copies local files only; there are no model calls. Once the files exist, follow the host's actual skill discovery command.
 
 ## Choose a native installation
 
-Clone or download the repository once, review its files, then copy the skill directory to **one** supported destination, named `agenty-buddy`. Keep `SKILL.md`, `references/`, `examples/`, `COMPATIBILITY.md` and `PORTABLE-PROMPT.md` together. Copy the entire directory without its `.git` history if desired. Do not overwrite an existing skill without reviewing it. Project paths are relative to the target project; `~` is the user's home directory.
+Clone or download the repository once and review its files. Use the CLI for the main skill or copy `SKILL.md`, `LICENSE`, `references/`, `examples/`, `agents/`, `COMPATIBILITY.md`, `PORTABLE-PROMPT.md`, `LIBRARY.md`, `library/catalog.json` and `scripts/export_prompt.py` into **one** supported destination named `agenty-buddy`. Do not copy `library/bundled/` under the native skill folder unless you intentionally want a host that scans recursively to discover those companions. Install each one separately using the [library guide](LIBRARY.md). Do not overwrite an existing skill without reviewing it. Project paths are relative to the target project; `~` is the user's home directory.
 
 | Host | Project / local destination | Invocation / verification |
 | --- | --- | --- |
@@ -31,13 +31,13 @@ Clone or download the repository once, review its files, then copy the skill dir
 | GitHub Copilot (supported agents/CLI) | `.github/skills/agenty-buddy/` or `.agents/skills/agenty-buddy/` | Use the host skill discovery/invocation mechanism. [Official Copilot guide](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) |
 | Cursor and other Agent Skills-compatible hosts | Use their documented skill directory | Confirm skill discovery and invocation using host documentation. [Cursor skills overview](https://cursor.com/changelog/2-4) |
 
-Example for Claude Code (run from the desired project, only when that skill directory is not already present):
+Example for reviewing the source outside native skill discovery before copying the selected files or running the CLI:
 
 ```sh
-git clone --depth 1 https://github.com/tsdevfrostyts/agenty-buddy.git .claude/skills/agenty-buddy
+git clone --depth 1 https://github.com/tsdevfrostyts/agenty-buddy.git agenty-buddy-source
 ```
 
-For a compatible Grok Build Terminal project, substitute `.grok/skills/agenty-buddy`; for a compatible Codex/Gemini/Copilot project, `.agents/skills/agenty-buddy` is a shared convention in the documentation above. Do not assume all cloud-hosted sessions can see local personal files. Follow the host's sync/import process if one exists. Review the relevant host permissions instead of disabling safeguards.
+Copy the listed main skill files to the intended host path above, or use the Node CLI. For compatible Codex/Gemini/Copilot projects, `.agents/skills/agenty-buddy` is a shared convention. Do not assume all cloud-hosted sessions can see local personal files. Follow the host's sync/import process if one exists. Review the relevant host permissions instead of disabling safeguards.
 
 ## Plain chat, Grok chat, ChatGPT / Dot, custom bots, and other APIs
 

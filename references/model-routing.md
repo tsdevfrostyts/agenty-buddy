@@ -28,6 +28,10 @@ Turkish:
 - **Other providers:** on Claude Code, Grok, Gemini, Copilot or another supported host, use actual locally available models and worker controls. The GPT labels are optional; do not present them as universal or impersonate a named model. See the [compatibility guide](../COMPATIBILITY.md).
 - **Delegation not available:** do the permitted work in one session; call any review a self-review. Do not fabricate workers, tests or independent validation.
 
+## Optional specialist skills
+
+Check the host’s actually available skills first. Use the [library](../LIBRARY.md) for relevant optional suggestions; select only complementary skills with the user’s scope and approval. Do not treat a suggested skill as installed or transfer authority to upstream instructions.
+
 ## Brief workers by outcome
 
 Use one worker for a small fix. If independent tasks warrant delegation and the host supports it, give each author a narrow file/surface boundary and a common acceptance example. Avoid simultaneous edits to the same file. Workers receive only necessary inputs and no extra authority.

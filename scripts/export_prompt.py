@@ -1,6 +1,7 @@
 """Build a standalone, provider-neutral prompt from the canonical skill files."""
 from pathlib import Path
 import argparse
+import json
 import re
 import sys
 
@@ -15,6 +16,8 @@ def render(category: str = "all") -> str:
         raise ValueError("Invalid SKILL.md frontmatter")
     main = main.replace("[cross-agent compatibility](COMPATIBILITY.md)", "the repository's cross-agent guide")
     main = main.replace("[portable prompt](PORTABLE-PROMPT.md)", "this standalone prompt")
+    main = main.replace("[skill library](LIBRARY.md)", "the inlined skill library below")
+    main = main.replace("[catalog](library/catalog.json)", "the inlined catalog")
     refs = ["references/model-routing.md"]
     if category in ("all", "application", "mixed"):
         refs.append("references/application.md")
@@ -34,7 +37,14 @@ def render(category: str = "all") -> str:
     for ref in refs:
         content = (ROOT / ref).read_text(encoding="utf-8").strip()
         content = content.replace("[compatibility guide](../COMPATIBILITY.md)", "included host-compatibility guidance in the repository")
+        content = content.replace("[library](../LIBRARY.md)", "inlined skill library")
         parts.append(content)
+    catalog = json.loads((ROOT / "library/catalog.json").read_text(encoding="utf-8"))
+    entries = [e for e in catalog["entries"] if category in ("all", "mixed") or category in e["categories"]]
+    parts.append("## Inlined skill library recommendations")
+    parts.append("Optional specialist skills; recommend only what matches the task and actual host. Bundled skills can be installed or printed from the release. Upstream entries are source references, not included instructions. Review the source, terms, capabilities and authorization before use.")
+    for entry in entries:
+        parts.append(f'- {entry["id"]} [{entry["kind"]}] — {entry["title"]}: {entry["description"]} Source: {entry["source"]}')
     return "\n\n".join(parts) + "\n"
 
 

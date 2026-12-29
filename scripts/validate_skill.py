@@ -1,6 +1,7 @@
 """Local package structure checks; no network or model calls."""
 from pathlib import Path
 import re
+import json
 import sys
 from urllib.parse import unquote
 from export_prompt import render
@@ -12,7 +13,7 @@ required = (
     "references/application.md", "references/web-design.md",
     "references/model-routing.md", "examples/scenarios.md",
     ".github/FUNDING.yml", "COMPATIBILITY.md", "PORTABLE-PROMPT.md",
-    "scripts/export_prompt.py",
+    "scripts/export_prompt.py", "LIBRARY.md", "library/catalog.json", "bin/library.mjs",
 )
 errors = []
 for name in required:
@@ -86,7 +87,70 @@ try:
 except (OSError, ValueError) as exc:
     errors.append("Portable export validation: " + str(exc))
 
+# Verify library structure, safe bundled paths, original skill manifests and
+# pinned external metadata. Network verification is a separate review.
+try:
+    catalog = json.loads((ROOT / "library/catalog.json").read_text(encoding="utf-8"))
+    if catalog.get("schemaVersion") != 1:
+        errors.append("Unexpected library schema")
+    categories = set(catalog.get("categories", []))
+    ids = set()
+    bundled = set()
+    for entry in catalog["entries"]:
+        ident = entry.get("id", "")
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ident) or ident in ids:
+            errors.append("Invalid or duplicate skill ID: " + ident)
+        ids.add(ident)
+        if not set(entry.get("categories", [])).issubset(categories) or not entry.get("keywords"):
+            errors.append("Invalid category or keywords: " + ident)
+        for field in ("title", "description", "note", "license", "skillName"):
+            if not entry.get(field):
+                errors.append("Missing field " + field + ": " + ident)
+        if entry.get("kind") == "bundled":
+            bundled.add(ident)
+            expected = "library/bundled/" + ident
+            if entry.get("path") != expected or entry.get("skillName") != ident:
+                errors.append("Invalid bundled path/name: " + ident)
+                continue
+            directory = ROOT / expected
+            manifest = directory / "SKILL.md"
+            license = directory / "LICENSE"
+            if not manifest.is_file() or not license.is_file() or directory.is_symlink():
+                errors.append("Missing bundled files: " + ident)
+                continue
+            contents = manifest.read_text(encoding="utf-8")
+            front = re.match(r"^---\nname: ([a-z0-9-]+)\ndescription: ([^\n]+)\n---\n", contents)
+            if not front or front.group(1) != ident or len(front.group(2)) > 1024:
+                errors.append("Invalid bundled SKILL.md: " + ident)
+            if license.read_bytes() != (ROOT / "LICENSE").read_bytes():
+                errors.append("Bundled license mismatch: " + ident)
+            if set(p.name for p in directory.iterdir()) != {"SKILL.md", "LICENSE"}:
+                errors.append("Unexpected bundled files: " + ident)
+        elif entry.get("kind") == "upstream":
+            repo, ref, path = (entry.get(k, "") for k in ("repo", "ref", "path"))
+            if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo) or not re.fullmatch(r"[0-9a-f]{40}",ref):
+                errors.append("Unpinned upstream source: " + ident)
+            if path.startswith("/") or ".." in path.split("/") or not path:
+                errors.append("Invalid upstream skill path: " + ident)
+            expected = f"https://github.com/{repo}/blob/{ref}/{path}/SKILL.md"
+            if entry.get("source") != expected or not entry.get("licenseUrl","").startswith(f"https://github.com/{repo}/blob/{ref}/"):
+                errors.append("Unpinned source/license link: " + ident)
+        else:
+            errors.append("Unknown library kind: " + ident)
+    if {p.name for p in (ROOT/"library/bundled").iterdir() if p.is_dir()} != bundled:
+        errors.append("Bundled catalog/directory mismatch")
+    if not ids:
+        errors.append("Empty library")
+    guide = (ROOT/"LIBRARY.md").read_text(encoding="utf-8")
+    for ident in ids:
+        if f"`{ident}`" not in guide:
+            errors.append("Library guide missing: " + ident)
+    if "## Inlined skill library recommendations" not in render("all"):
+        errors.append("Standalone library missing")
+except (ValueError, OSError, KeyError, TypeError) as exc:
+    errors.append("Library validation: " + str(exc))
+
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(1)
-print(f"PASS: {len(required)} required files; frontmatter, routed references, local links, model choices, funding placement and standalone exports.")
+print(f"PASS: {len(required)} required files; frontmatter, routed references, local links, model choices, funding placement, standalone exports and library catalog.")

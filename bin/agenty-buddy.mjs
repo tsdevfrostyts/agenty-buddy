@@ -3,6 +3,7 @@ import { copyFileSync, constants, lstatSync, mkdirSync, readFileSync, realpathSy
 import { homedir } from 'node:os';
 import { join, resolve, relative, isAbsolute, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { libraryCommand } from './library.mjs';
 
 const sourceRoot = fileURLToPath(new URL('../', import.meta.url));
 const pkg = JSON.parse(readFileSync(join(sourceRoot, 'package.json'), 'utf8'));
@@ -19,7 +20,7 @@ const agents = Object.freeze({
   cursor: { project: '.cursor/skills', user: '.cursor/skills' },
 });
 const skillFiles = [
-  'SKILL.md', 'LICENSE', 'COMPATIBILITY.md', 'PORTABLE-PROMPT.md',
+  'SKILL.md', 'LICENSE', 'COMPATIBILITY.md', 'PORTABLE-PROMPT.md', 'LIBRARY.md', 'library/catalog.json',
   'agents/openai.yaml', 'references/application.md', 'references/web-design.md',
   'references/model-routing.md', 'examples/scenarios.md', 'scripts/export_prompt.py',
 ];
@@ -31,6 +32,7 @@ Usage:
   agenty-buddy prompt
   agenty-buddy install --agent <name> [--scope project|user] [--dry-run]
   agenty-buddy --version
+  agenty-buddy library help
 
 Agents: ${Object.keys(agents).join(', ')}
 Defaults: project scope; --agent is required. Install only copies the
@@ -50,13 +52,13 @@ function inside(base, target) {
   return rel !== '' && rel !== '..' && !rel.startsWith('..' + sep) && !isAbsolute(rel);
 }
 
-function targetPath(agent, scope) {
+function targetPath(agent, scope, name = skillName) {
   if (!Object.hasOwn(agents, agent)) throw new Error('Unknown agent: ' + agent);
   const path = agents[agent][scope];
   if (!path) throw new Error(`Scope ${scope} is not supported for ${agent}`);
   const base = realpathSync(scope === 'user' ? homedir() : process.cwd());
   const segments = path.split('/');
-  const target = resolve(base, ...segments, skillName);
+  const target = resolve(base, ...segments, name);
   if (!inside(base, target)) throw new Error('Installation target escaped scope');
   return { base, segments, target };
 }
@@ -101,17 +103,17 @@ function parseInstall(args) {
   return options;
 }
 
-function install(args) {
+function install(args, name = skillName, source = sourceRoot, files = skillFiles) {
   const { agent, scope, dryRun } = parseInstall(args);
-  const { base, segments, target } = targetPath(agent, scope);
+  const { base, segments, target } = targetPath(agent, scope, name);
   verifyParents(base, segments, false);
   if (exists(target)) throw new Error('Skill already exists; no files changed: ' + target);
-  for (const name of skillFiles) {
-    const stat = lstatSync(join(sourceRoot, name));
+  for (const name of files) {
+    const stat = lstatSync(join(source, name));
     if (!stat.isFile() || stat.isSymbolicLink()) throw new Error('Invalid bundled file: ' + name);
   }
   if (dryRun) {
-    console.log('Would install ' + skillName + ' to ' + target);
+    console.log('Would install ' + name + ' to ' + target);
     console.log('No files written.');
     return;
   }
@@ -119,17 +121,17 @@ function install(args) {
   // Exclusive directory creation prevents replacing an existing skill.
   mkdirSync(target);
   try {
-    for (const name of skillFiles) {
+    for (const name of files) {
       const out = join(target, name);
       if (!inside(target, out)) throw new Error('Invalid bundled destination');
       const parent = name.split('/').slice(0, -1);
       verifyParents(target, parent, true);
-      copyFileSync(join(sourceRoot, name), out, constants.COPYFILE_EXCL);
+      copyFileSync(join(source, name), out, constants.COPYFILE_EXCL);
     }
   } catch (err) {
     throw new Error(`Installation incomplete at ${target}; inspect the new folder before retrying. ${err.message}`);
   }
-  console.log('Installed ' + skillName + ' at ' + target);
+  console.log('Installed ' + name + ' at ' + target);
   console.log('Use your agent host to discover and invoke the skill.');
 }
 
@@ -148,6 +150,11 @@ try {
     if (args.length) throw new Error('Unexpected arguments for prompt');
     process.stdout.write(readFileSync(join(sourceRoot, 'PORTABLE-PROMPT.md'), 'utf8'));
   } else if (command === 'install') install(args);
+  else if (command === 'library') libraryCommand(args, sourceRoot, (entry, installArgs)=>{
+    if (!/^agenty-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.id) || entry.skillName!==entry.id ||
+        entry.path!=='library/bundled/'+entry.id) throw new Error('Invalid bundled skill');
+    install(installArgs, entry.id, join(sourceRoot, entry.path), ['SKILL.md','LICENSE']);
+  });
   else throw new Error('Unknown command: ' + command);
 } catch (err) {
   console.error('Agenty Buddy: ' + err.message);

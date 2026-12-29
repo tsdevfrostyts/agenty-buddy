@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+- Added a curated library of 12 original installable companion skills and 33 pinned upstream skill recommendations in 26 categories.
+- Added offline category/keyword recommendations, list/show, explicit bundled installation and prompt export.
+- Expanded the master skill with skill composition, research, data/integration/automation and deliverable checks.
+- Extended standalone prompt export and documented cross-agent library usage.
+- Upstream skills are links and reviewable setup guidance, never auto-installed or redistributed.
+
 ## 1.0.0
 
 - Comprehensive application and web design skill, model routing and quality gates.
