@@ -83,7 +83,34 @@ test('invalid library input is rejected without writes',t=>{
     ['library','list','--category','nonexistent'],['library','recommend'],
     ['library','recommend','--query','test','--limit','0'],['library','recommend','--query','the and'],['library','prompt','../outside'],
     ['library','install','agenty-design-system','--agent','../outside'],
-    ['library','show','android-adaptive','--unexpected'],['library','recommend','--query','test','--query','x']
+    ['library','show','android-adaptive','--unexpected'],['library','status','--agent','invalid','--category','skills','--kind','bundled'],['library','status','--agent','grok-bot','--scope','user'],['library','recommend','--query','test','--query','x']
   ]) assert.notEqual(run(d,args).status,0,args.join(' '));
   assert.equal(existsSync(join(d,'.agents')),false);
+});
+test('ready list and recommendations are explicitly prompt-ready without installation',t=>{
+  const d=fixture(t);
+  const list=run(d,['library','list','--ready']);
+  assert.equal(list.status,0,list.stderr);assert.match(list.stdout,/12 skill\(s\)/);
+  assert.match(list.stdout,/\[prompt-ready\]/);assert.doesNotMatch(list.stdout,/\[upstream\]/);
+  const rec=run(d,['library','recommend','--category','web','--query','seo','--ready']);
+  assert.match(rec.stdout,/agenty-seo-validation/);assert.doesNotMatch(rec.stdout,/\[upstream\]/);
+  assert.equal(existsSync(join(d,'.agents')),false);
+});
+test('status detects present local manifest, prompt-ready entries and unknown state without writes',t=>{
+  const d=fixture(t);
+  const upstream=join(d,'.claude/skills/web-design-guidelines');
+  mkdirSync(upstream,{recursive:true});
+  writeFileSync(join(upstream,'SKILL.md'),'---\nname: web-design-guidelines\ndescription: Fixture\n---\n');
+  const wrong=join(d,'.claude/skills/frontend-design');
+  mkdirSync(wrong,{recursive:true});writeFileSync(join(wrong,'SKILL.md'),'---\nname: wrong-name\n---\n');
+  const all=run(d,['library','status','--agent','claude','--scope','project']);
+  assert.equal(all.status,0,all.stderr);
+  assert.match(all.stdout,/vercel-web-design-guidelines — present-on-disk \(confirm host\)/);
+  assert.match(all.stdout,/anthropic-frontend-design — local availability unknown/);
+  assert.match(all.stdout,/agenty-motion-accessibility — prompt-ready \(no skill installation\)/);
+  const ready=run(d,['library','status','--agent','claude','--scope','project','--ready']);
+  assert.match(ready.stdout,/vercel-web-design-guidelines — present-on-disk/);
+  assert.doesNotMatch(ready.stdout,/anthropic-frontend-design —/);
+  assert.equal(existsSync(join(d,'.claude/skills/agenty-motion-accessibility')),false);
+  assert.equal(readFileSync(join(upstream,'SKILL.md'),'utf8'),'---\nname: web-design-guidelines\ndescription: Fixture\n---\n');
 });

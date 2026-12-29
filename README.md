@@ -27,12 +27,14 @@ Use Agenty Buddy with Claude Code, Grok Build (including the Agent SDK/bot), Gem
 
 ```sh
 agenty-buddy library list
+agenty-buddy library list --ready
+agenty-buddy library status --agent codex --scope project --ready
 agenty-buddy library recommend --category web --query "animation and accessibility"
 agenty-buddy library show android-compose-performance
 agenty-buddy library install agenty-responsive-browser-qa --agent codex
 ```
 
-Bundled skills are copied only when you select them. Upstream entries reference pinned sources, license and optional reviewed setup; no third-party code is bundled or silently downloaded. The main skill recommends only relevant skills and checks host support. The portable prompt contains the catalog for plain chat.
+Use `--ready` for bundled prompt-ready skills (no native installation needed for text use); local `status` also shows existing manifests, subject to host activation. Bundled skills are copied only when you select them. Upstream entries reference pinned sources, license and optional reviewed setup; no third-party code is bundled or silently downloaded. The main skill recommends only relevant skills and checks host support. The portable prompt contains the catalog for plain chat.
 
 ## The model picker
 

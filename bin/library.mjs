@@ -20,6 +20,7 @@ function filters(args, keys) {
   for (let i = 0; i < args.length; i++) {
     const flag = args[i];
     if (!keys.includes(flag) || Object.hasOwn(options, flag)) throw new Error('Invalid or repeated option: ' + flag);
+    if (flag === '--ready') { options[flag] = true; continue; }
     const value = args[++i];
     if (!value || value.startsWith('--')) throw new Error('Missing value for ' + flag);
     options[flag] = value;
@@ -27,15 +28,15 @@ function filters(args, keys) {
   return options;
 }
 
-function selected(catalog, options) {
+function selected(catalog, options, statusMode = false) {
   const category = options['--category'], kind = options['--kind'];
   if (category && !catalog.categories.includes(category)) throw new Error('Unknown category: ' + category);
   if (kind && !['bundled', 'upstream'].includes(kind)) throw new Error('Unknown kind: ' + kind);
-  return catalog.entries.filter(x=>(!category || x.categories.includes(category)) && (!kind || x.kind === kind));
+  return catalog.entries.filter(x=>(!category || x.categories.includes(category)) && (!kind || x.kind === kind) && (statusMode || !options['--ready'] || x.availability==='prompt-ready'));
 }
 
 function lines(entry) {
-  return `${entry.id} [${entry.kind}] — ${entry.title}: ${entry.description}`;
+  return `${entry.id} [${entry.kind}] [${entry.availability}] — ${entry.title}: ${entry.description}`;
 }
 
 function rank(entries, query='') {
@@ -56,29 +57,30 @@ function rank(entries, query='') {
   }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score || Number(b.entry.kind==='bundled')-Number(a.entry.kind==='bundled') || a.entry.id.localeCompare(b.entry.id));
 }
 
-export function libraryCommand(args, root, installBundled) {
+export function libraryCommand(args, root, installBundled, probeInstalled, agentScopes) {
   const catalog = readCatalog(root);
   const [command, ...rest] = args;
   if (!command || ['help','--help','-h'].includes(command)) {
     console.log(`Skill library (offline catalog)
-  agenty-buddy library list [--category <category>] [--kind bundled|upstream]
-  agenty-buddy library recommend [--category <category>] [--query "task"] [--kind bundled|upstream] [--limit 1-20]
+  agenty-buddy library list [--category <category>] [--kind bundled|upstream] [--ready]
+  agenty-buddy library recommend [--category <category>] [--query "task"] [--kind bundled|upstream] [--limit 1-20] [--ready]
+  agenty-buddy library status --agent <name> [--scope project|user|both] [--category <category>] [--ready]
   agenty-buddy library show <id>
   agenty-buddy library prompt <bundled-id>
   agenty-buddy library install <bundled-id> --agent <name> [--scope project|user] [--dry-run]
 Categories: ${catalog.categories.join(', ')}
-Bundled skills install locally; third-party entries provide reviewed source references, not bundled content.`);
+Prompt-ready bundled skills can be used as text without skill installation. Status checks known local paths only; host activation must be confirmed. Third-party entries provide source references, not bundled content.`);
     return;
   }
   if (command === 'list') {
-    const options = filters(rest, ['--category','--kind']);
+    const options = filters(rest, ['--category','--kind','--ready']);
     const entries = selected(catalog,options);
     console.log(`${entries.length} skill(s)`);
     for (const entry of entries) console.log(lines(entry));
     return;
   }
   if (command === 'recommend') {
-    const options = filters(rest, ['--category','--query','--kind','--limit']);
+    const options = filters(rest, ['--category','--query','--kind','--limit','--ready']);
     if (!options['--category'] && !options['--query']) throw new Error('Provide --category or --query');
     if (options['--query'] && !split(options['--query']).some(word=>!stop.has(word))) throw new Error('Query must contain a meaningful task word');
     const limit = Number(options['--limit'] ?? 6);
@@ -89,6 +91,25 @@ Bundled skills install locally; third-party entries provide reviewed source refe
     for (const {entry} of ranked.slice(0,limit)) console.log(lines(entry)+'\n  '+entry.note);
     return;
   }
+  if (command === 'status') {
+    const options=filters(rest,['--agent','--scope','--category','--kind','--ready']);
+    if (!options['--agent']) throw new Error('Use --agent <name>');
+    const agent=options['--agent'];
+    if (!Object.hasOwn(agentScopes,agent)) throw new Error('Unknown agent: '+agent);
+    const scope=options['--scope']??'both';
+    if (!['project','user','both'].includes(scope)) throw new Error('Invalid scope: '+scope);
+    if(scope!=='both' && !Object.hasOwn(agentScopes[agent],scope)) throw new Error('Scope '+scope+' is not supported for '+agent);
+    console.log('Known local paths only. Present does not confirm native activation or upstream version; check your host.');
+    for(const entry of selected(catalog,options,true)) {
+      const state=probeInstalled(entry,options['--agent'],scope);
+      const present=state.some(x=>x.state==='present');
+      const unknown=state.some(x=>x.state==='unknown');
+      if(options['--ready'] && !present && entry.availability!=='prompt-ready') continue;
+      const label=present?'present-on-disk (confirm host)':entry.availability==='prompt-ready'?'prompt-ready (no skill installation)':unknown?'local availability unknown':'check host / review for optional install';
+      console.log(entry.id+' — '+label+' | '+state.map(x=>x.scope+': '+x.state).join(', '));
+    }
+    return;
+  }
   if (!['show','prompt','install'].includes(command)) throw new Error('Unknown library command: '+command);
   const [id,...remaining] = rest;
   const entry = catalog.entries.find(x=>x.id===id);
@@ -97,6 +118,7 @@ Bundled skills install locally; third-party entries provide reviewed source refe
     if (remaining.length) throw new Error('Unexpected arguments for show');
     console.log(lines(entry));
     console.log('Categories: '+entry.categories.join(', '));
+    console.log('Readiness: '+(entry.availability==='prompt-ready'?'Bundled prompt usable without skill installation':'Check host availability first; if absent, inspect upstream before optional install'));
     console.log('License: '+entry.license);
     console.log('Source: '+entry.source);
     if (entry.licenseUrl) console.log('License source: '+entry.licenseUrl);

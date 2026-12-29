@@ -84,6 +84,30 @@ function verifyParents(base, segments, create) {
   }
 }
 
+// Read only the known skill manifest at the selected host path. Do not follow
+// symlinked directories or claim activation from filesystem presence.
+function probeInstalled(entry, agent, scope) {
+  if (!Object.hasOwn(agents,agent)) throw new Error('Unknown agent: '+agent);
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.skillName)) throw new Error('Invalid catalog skill name');
+  const scopes=scope==='both'?['project','user'].filter(s=>Object.hasOwn(agents[agent],s)):[scope];
+  return scopes.map(s=>{
+    if(!Object.hasOwn(agents[agent],s)) throw new Error('Scope '+s+' is not supported for '+agent);
+    try {
+      const {base,segments,target}=targetPath(agent,s,entry.skillName);
+      verifyParents(base,segments,false);
+      const dir=exists(target);
+      if(!dir) return {scope:s,state:'absent'};
+      if(dir.isSymbolicLink() || !dir.isDirectory() || !inside(base,realpathSync(target))) return {scope:s,state:'unknown'};
+      const f=join(target,'SKILL.md'), st=exists(f);
+      if(!st || !st.isFile() || st.isSymbolicLink() || st.size>1024*1024) return {scope:s,state:'unknown'};
+      const txt=readFileSync(f,'utf8');
+      const front=/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(txt);
+      const name=front?.[1].match(/^name:\s*["']?([a-z0-9-]+)["']?\s*$/m)?.[1];
+      return {scope:s,state:name===entry.skillName?'present':'unknown'};
+    } catch { return {scope:s,state:'unknown'}; }
+  });
+}
+
 function parseInstall(args) {
   const options = { scope: 'project', dryRun: false };
   const seen = new Set();
@@ -154,7 +178,7 @@ try {
     if (!/^agenty-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.id) || entry.skillName!==entry.id ||
         entry.path!=='library/bundled/'+entry.id) throw new Error('Invalid bundled skill');
     install(installArgs, entry.id, join(sourceRoot, entry.path), ['SKILL.md','LICENSE']);
-  });
+  }, probeInstalled, agents);
   else throw new Error('Unknown command: ' + command);
 } catch (err) {
   console.error('Agenty Buddy: ' + err.message);

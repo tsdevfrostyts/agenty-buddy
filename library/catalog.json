@@ -58,7 +58,8 @@
       "path": "library/bundled/agenty-motion-accessibility",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-motion-accessibility",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-responsive-browser-qa",
@@ -90,7 +91,8 @@
       "path": "library/bundled/agenty-responsive-browser-qa",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-responsive-browser-qa",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-mobile-lifecycle",
@@ -123,7 +125,8 @@
       "path": "library/bundled/agenty-mobile-lifecycle",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-mobile-lifecycle",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-debugging-evidence",
@@ -153,7 +156,8 @@
       "path": "library/bundled/agenty-debugging-evidence",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-debugging-evidence",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-release-readiness",
@@ -186,7 +190,8 @@
       "path": "library/bundled/agenty-release-readiness",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-release-readiness",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-privacy-review",
@@ -218,7 +223,8 @@
       "path": "library/bundled/agenty-privacy-review",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-privacy-review",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-design-system",
@@ -250,7 +256,8 @@
       "path": "library/bundled/agenty-design-system",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-design-system",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-seo-validation",
@@ -281,7 +288,8 @@
       "path": "library/bundled/agenty-seo-validation",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-seo-validation",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-api-contract",
@@ -314,7 +322,8 @@
       "path": "library/bundled/agenty-api-contract",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-api-contract",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-database-migrations",
@@ -348,7 +357,8 @@
       "path": "library/bundled/agenty-database-migrations",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-database-migrations",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-localization-content",
@@ -380,7 +390,8 @@
       "path": "library/bundled/agenty-localization-content",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-localization-content",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "agenty-review-gate",
@@ -412,7 +423,8 @@
       "path": "library/bundled/agenty-review-gate",
       "license": "MIT",
       "source": "https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-review-gate",
-      "note": "Install from the bundled offline package; no external dependency."
+      "note": "Install from the bundled offline package; no external dependency.",
+      "availability": "prompt-ready"
     },
     {
       "id": "cloudflare-web-perf",
@@ -441,7 +453,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Review the actual target environment and browser evidence."
+      "note": "Review the actual target environment and browser evidence.",
+      "availability": "check-host"
     },
     {
       "id": "cloudflare-workers-best-practices",
@@ -467,7 +480,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-best-practices/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Cloudflare Worker projects only."
+      "note": "Cloudflare Worker projects only.",
+      "availability": "check-host"
     },
     {
       "id": "cloudflare-wrangler",
@@ -492,7 +506,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/wrangler/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Deployment requires separately authorized Cloudflare access."
+      "note": "Deployment requires separately authorized Cloudflare access.",
+      "availability": "check-host"
     },
     {
       "id": "cloudflare-durable-objects",
@@ -518,7 +533,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Verify Cloudflare platform and plan."
+      "note": "Verify Cloudflare platform and plan.",
+      "availability": "check-host"
     },
     {
       "id": "cloudflare-agents-sdk",
@@ -544,7 +560,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/agents-sdk/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Cloudflare Agents SDK projects, not generic agent hosts."
+      "note": "Cloudflare Agents SDK projects, not generic agent hosts.",
+      "availability": "check-host"
     },
     {
       "id": "cloudflare-platform",
@@ -570,7 +587,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Check actual service access and pricing before changes."
+      "note": "Check actual service access and pricing before changes.",
+      "availability": "check-host"
     },
     {
       "id": "cloudflare-one",
@@ -597,7 +615,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-one/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Do not change access grants without user authorization."
+      "note": "Do not change access grants without user authorization.",
+      "availability": "check-host"
     },
     {
       "id": "cloudflare-email-service",
@@ -624,7 +643,8 @@
       "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-email-service/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/LICENSE",
-      "note": "Do not send mail or change DNS/routing without scope."
+      "note": "Do not send mail or change DNS/routing without scope.",
+      "availability": "check-host"
     },
     {
       "id": "anthropic-frontend-design",
@@ -652,7 +672,8 @@
       "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/LICENSE.txt",
-      "note": "Use the current project's brand; do not assume Claude tooling is installed."
+      "note": "Use the current project's brand; do not assume Claude tooling is installed.",
+      "availability": "check-host"
     },
     {
       "id": "anthropic-webapp-testing",
@@ -680,7 +701,8 @@
       "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/LICENSE.txt",
-      "note": "Requires the testing environment and Playwright tools."
+      "note": "Requires the testing environment and Playwright tools.",
+      "availability": "check-host"
     },
     {
       "id": "anthropic-web-artifacts-builder",
@@ -706,7 +728,8 @@
       "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder/LICENSE.txt",
-      "note": "Upstream targets Claude artifacts; adapt only when compatible."
+      "note": "Upstream targets Claude artifacts; adapt only when compatible.",
+      "availability": "check-host"
     },
     {
       "id": "anthropic-brand-guidelines",
@@ -729,7 +752,8 @@
       "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/LICENSE.txt",
-      "note": "Brand-specific, not generic brand guidance; avoid reusing another brand."
+      "note": "Brand-specific, not generic brand guidance; avoid reusing another brand.",
+      "availability": "check-host"
     },
     {
       "id": "marketing-seo-audit",
@@ -756,7 +780,8 @@
       "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE",
-      "note": "Verify live primary evidence and avoid claiming rankings."
+      "note": "Verify live primary evidence and avoid claiming rankings.",
+      "availability": "check-host"
     },
     {
       "id": "vercel-react-best-practices",
@@ -784,7 +809,8 @@
       "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md",
       "license": "MIT (upstream declaration)",
       "licenseUrl": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/README.md#license",
-      "note": "For actual React/Next.js projects."
+      "note": "For actual React/Next.js projects.",
+      "availability": "check-host"
     },
     {
       "id": "vercel-composition-patterns",
@@ -811,7 +837,8 @@
       "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md",
       "license": "MIT (upstream declaration)",
       "licenseUrl": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/README.md#license",
-      "note": "Framework-specific; preserve the project's stack."
+      "note": "Framework-specific; preserve the project's stack.",
+      "availability": "check-host"
     },
     {
       "id": "impeccable",
@@ -840,7 +867,8 @@
       "source": "https://github.com/pbakaus/impeccable/blob/5b8a57f563a217cdae9328ffe7adaae972be7b5c/.agents/skills/impeccable/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/pbakaus/impeccable/blob/5b8a57f563a217cdae9328ffe7adaae972be7b5c/LICENSE",
-      "note": "The upstream installer may provision tools/hooks. Inspect contents; never silently run installers."
+      "note": "The upstream installer may provision tools/hooks. Inspect contents; never silently run installers.",
+      "availability": "check-host"
     },
     {
       "id": "vercel-web-design-guidelines",
@@ -868,7 +896,8 @@
       "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md",
       "license": "MIT (upstream declaration)",
       "licenseUrl": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/README.md#license",
-      "note": "Review current source and actual rendered behavior."
+      "note": "Review current source and actual rendered behavior.",
+      "availability": "check-host"
     },
     {
       "id": "android-testing-setup",
@@ -896,7 +925,8 @@
       "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/testing/testing-setup/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
-      "note": "Requires the relevant Android SDK/build setup."
+      "note": "Requires the relevant Android SDK/build setup.",
+      "availability": "check-host"
     },
     {
       "id": "android-adaptive",
@@ -925,7 +955,8 @@
       "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/adaptive/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
-      "note": "For Android Compose projects."
+      "note": "For Android Compose projects.",
+      "availability": "check-host"
     },
     {
       "id": "android-compose-performance",
@@ -954,7 +985,8 @@
       "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/jetpack-compose-performance/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
-      "note": "Compare equivalent variants/devices; avoid universal FPS claims."
+      "note": "Compare equivalent variants/devices; avoid universal FPS claims.",
+      "availability": "check-host"
     },
     {
       "id": "android-anr-audit",
@@ -982,7 +1014,8 @@
       "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/performance/anr-audit-and-fix/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
-      "note": "Requires relevant traces and an authorized environment."
+      "note": "Requires relevant traces and an authorized environment.",
+      "availability": "check-host"
     },
     {
       "id": "android-permissions",
@@ -1010,7 +1043,8 @@
       "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/security/android-permissions-security/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
-      "note": "Defensive own-code review only."
+      "note": "Defensive own-code review only.",
+      "availability": "check-host"
     },
     {
       "id": "supabase-postgres",
@@ -1039,7 +1073,8 @@
       "source": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/LICENSE",
-      "note": "Test fixtures and migration safety; do not alter production without authorization."
+      "note": "Test fixtures and migration safety; do not alter production without authorization.",
+      "availability": "check-host"
     },
     {
       "id": "supabase-platform",
@@ -1069,7 +1104,8 @@
       "source": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/LICENSE",
-      "note": "Only authorized projects and environments."
+      "note": "Only authorized projects and environments.",
+      "availability": "check-host"
     },
     {
       "id": "superpowers-systematic-debugging",
@@ -1098,7 +1134,8 @@
       "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
-      "note": "Use provided fixtures; preserve unrelated work."
+      "note": "Use provided fixtures; preserve unrelated work.",
+      "availability": "check-host"
     },
     {
       "id": "superpowers-tdd",
@@ -1125,7 +1162,8 @@
       "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
-      "note": "Use when feasible; follow project tests and meaningful acceptance."
+      "note": "Use when feasible; follow project tests and meaningful acceptance.",
+      "availability": "check-host"
     },
     {
       "id": "superpowers-code-review",
@@ -1154,7 +1192,8 @@
       "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
-      "note": "Independent reviewers only when actually available."
+      "note": "Independent reviewers only when actually available.",
+      "availability": "check-host"
     },
     {
       "id": "superpowers-git-worktrees",
@@ -1181,7 +1220,8 @@
       "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
-      "note": "Verify clean scope and preserve existing files."
+      "note": "Verify clean scope and preserve existing files.",
+      "availability": "check-host"
     },
     {
       "id": "superpowers-verification",
@@ -1211,7 +1251,8 @@
       "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
-      "note": "Only claim checks actually run."
+      "note": "Only claim checks actually run.",
+      "availability": "check-host"
     },
     {
       "id": "anthropic-mcp-builder",
@@ -1239,7 +1280,8 @@
       "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/LICENSE.txt",
-      "note": "Requires an actual service, scoped authentication and supported host."
+      "note": "Requires an actual service, scoped authentication and supported host.",
+      "availability": "check-host"
     },
     {
       "id": "anthropic-skill-creator",
@@ -1267,7 +1309,8 @@
       "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md",
       "license": "Apache-2.0",
       "licenseUrl": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/LICENSE.txt",
-      "note": "Do not disclose internal host instructions or unsupported capabilities."
+      "note": "Do not disclose internal host instructions or unsupported capabilities.",
+      "availability": "check-host"
     },
     {
       "id": "copilot-api-breaking-changes",
@@ -1295,7 +1338,8 @@
       "source": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/api-breaking-change-detector/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/LICENSE",
-      "note": "C# API and JavaScript/TypeScript consumer scope, not all languages."
+      "note": "C# API and JavaScript/TypeScript consumer scope, not all languages.",
+      "availability": "check-host"
     },
     {
       "id": "copilot-architecture-blueprint",
@@ -1324,7 +1368,8 @@
       "source": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/architecture-blueprint-generator/SKILL.md",
       "license": "MIT",
       "licenseUrl": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/LICENSE",
-      "note": "Ground the document in actual source and verified boundaries."
+      "note": "Ground the document in actual source and verified boundaries.",
+      "availability": "check-host"
     }
   ]
 }

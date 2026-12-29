@@ -234,7 +234,7 @@ Use the the inlined skill library below and its the inlined catalog when a subst
 | Git isolation, PR review, testing and release | Review gate, worktrees, verification-before-completion, release readiness, Wrangler when appropriate |
 | Creating reusable agent workflows | Skill creator and the Agenty Buddy compatibility guide |
 
-Offer two to four relevant choices with reasons and prerequisites, or continue with a clearly selected existing skill when it fits. Use the user's language. Prefer complementary skills over multiple competing general playbooks. If the task is simple or no specialist improves it, do the task normally. Never delay an unrelated small question with a library listing.
+Offer two to four relevant choices with reasons and prerequisites, or continue with a clearly selected existing skill when it fits. Label recommendations **available now** only when the actual host advertises/loads the skill; if already available, use it without reinstalling. Label bundled text **prompt-ready (no native skill installation)**; distinguish a local manifest found on disk from confirmed host activation. External entries absent from the host are **optional install after review**, not ready by default. The CLI status command is a local, read-only hint; cloud/host inventory is authoritative. Use the user's language. Prefer complementary skills over multiple competing general playbooks. If the task is simple or no specialist improves it, do the task normally. Never delay an unrelated small question with a library listing.
 
 ### Installation and use
 
@@ -433,94 +433,94 @@ If the user already requests a model or says to choose automatically, do not ask
 
 ## Inlined skill library recommendations
 
-Optional specialist skills; recommend only what matches the task and actual host. Bundled skills can be installed or printed from the release. Upstream entries are source references, not included instructions. Review the source, terms, capabilities and authorization before use.
+Optional specialist skills; recommend only what matches the task and actual host. Prompt-ready bundled skills can be used as text without native installation. Check your host’s actual available skills before installing anything; use already available skills directly. Upstream entries are source references, not included instructions. Review the source, terms, capabilities and authorization before use.
 
-- agenty-motion-accessibility [bundled] — Motion and accessibility: Design and verify accessible motion for controls, galleries, menus and same-page transitions. Use when an interaction jumps, replays unexpectedly, ignores reduced motion or loses focus. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-motion-accessibility
+- agenty-motion-accessibility [bundled; prompt-ready] — Motion and accessibility: Design and verify accessible motion for controls, galleries, menus and same-page transitions. Use when an interaction jumps, replays unexpectedly, ignores reduced motion or loses focus. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-motion-accessibility
 
-- agenty-responsive-browser-qa [bundled] — Responsive browser QA: Diagnose responsive layout, navigation and content regressions in rendered websites or browser products, including long labels, zoom and narrow viewport failures. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-responsive-browser-qa
+- agenty-responsive-browser-qa [bundled; prompt-ready] — Responsive browser QA: Diagnose responsive layout, navigation and content regressions in rendered websites or browser products, including long labels, zoom and narrow viewport failures. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-responsive-browser-qa
 
-- agenty-mobile-lifecycle [bundled] — Mobile lifecycle and performance: Verify mobile application state, lifecycle recovery and perceived performance across backgrounding, interruption, restart and constrained devices. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-mobile-lifecycle
+- agenty-mobile-lifecycle [bundled; prompt-ready] — Mobile lifecycle and performance: Verify mobile application state, lifecycle recovery and perceived performance across backgrounding, interruption, restart and constrained devices. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-mobile-lifecycle
 
-- agenty-debugging-evidence [bundled] — Debugging with evidence: Turn a reported software defect into a reproducible case, discriminating diagnosis and narrowly verified repair. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-debugging-evidence
+- agenty-debugging-evidence [bundled; prompt-ready] — Debugging with evidence: Turn a reported software defect into a reproducible case, discriminating diagnosis and narrowly verified repair. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-debugging-evidence
 
-- agenty-release-readiness [bundled] — Release readiness and recovery: Prepare and verify an authorized software release, artifact identity, contents, environment separation and realistic recovery. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-release-readiness
+- agenty-release-readiness [bundled; prompt-ready] — Release readiness and recovery: Prepare and verify an authorized software release, artifact identity, contents, environment separation and realistic recovery. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-release-readiness
 
-- agenty-privacy-review [bundled] — Privacy and access review: Review feature data handling and access boundaries using source inspection, synthetic records and authorized defensive checks. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-privacy-review
+- agenty-privacy-review [bundled; prompt-ready] — Privacy and access review: Review feature data handling and access boundaries using source inspection, synthetic records and authorized defensive checks. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-privacy-review
 
-- agenty-design-system [bundled] — Design system and component audit: Create or audit a coherent design system for UI changes, reusable tokens, semantic component states and brand-specific hierarchy. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-design-system
+- agenty-design-system [bundled; prompt-ready] — Design system and component audit: Create or audit a coherent design system for UI changes, reusable tokens, semantic component states and brand-specific hierarchy. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-design-system
 
-- agenty-seo-validation [bundled] — Search discovery and metadata validation: Validate public web search readiness, canonical routing, sitemap, robots, favicon and social metadata using actual deployed responses. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-seo-validation
+- agenty-seo-validation [bundled; prompt-ready] — Search discovery and metadata validation: Validate public web search readiness, canonical routing, sitemap, robots, favicon and social metadata using actual deployed responses. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-seo-validation
 
-- agenty-api-contract [bundled] — API contract and integration review: Design, test or review API and bot integrations with versioned contracts, authentication boundaries, retries and failure-handling fixtures. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-api-contract
+- agenty-api-contract [bundled; prompt-ready] — API contract and integration review: Design, test or review API and bot integrations with versioned contracts, authentication boundaries, retries and failure-handling fixtures. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-api-contract
 
-- agenty-database-migrations [bundled] — Database migration safety: Plan and test schema changes, data migration, indexes, backups and rollback with populated fixtures and explicit recovery boundaries. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-database-migrations
+- agenty-database-migrations [bundled; prompt-ready] — Database migration safety: Plan and test schema changes, data migration, indexes, backups and rollback with populated fixtures and explicit recovery boundaries. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-database-migrations
 
-- agenty-localization-content [bundled] — Localization and content integrity: Review translations, text overflow, semantic content, factual claims and locale-specific navigation across web or application interfaces. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-localization-content
+- agenty-localization-content [bundled; prompt-ready] — Localization and content integrity: Review translations, text overflow, semantic content, factual claims and locale-specific navigation across web or application interfaces. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-localization-content
 
-- agenty-review-gate [bundled] — Independent review and acceptance: Perform evidence-based independent review of a candidate commit or artifact against user requirements, regressions, risk and product usability. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-review-gate
+- agenty-review-gate [bundled; prompt-ready] — Independent review and acceptance: Perform evidence-based independent review of a candidate commit or artifact against user requirements, regressions, risk and product usability. Source: https://github.com/tsdevfrostyts/agenty-buddy/tree/main/library/bundled/agenty-review-gate
 
-- cloudflare-web-perf [upstream] — Web performance: Diagnose slow page loads, layout shifts and sluggish interaction. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf/SKILL.md
+- cloudflare-web-perf [upstream; check-host] — Web performance: Diagnose slow page loads, layout shifts and sluggish interaction. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf/SKILL.md
 
-- cloudflare-workers-best-practices [upstream] — Cloudflare Workers best practices: Review existing Worker request handling and configuration. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-best-practices/SKILL.md
+- cloudflare-workers-best-practices [upstream; check-host] — Cloudflare Workers best practices: Review existing Worker request handling and configuration. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-best-practices/SKILL.md
 
-- cloudflare-wrangler [upstream] — Wrangler: Preview or deploy an existing Wrangler-configured project. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/wrangler/SKILL.md
+- cloudflare-wrangler [upstream; check-host] — Wrangler: Preview or deploy an existing Wrangler-configured project. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/wrangler/SKILL.md
 
-- cloudflare-durable-objects [upstream] — Durable Objects: Coordinate persistent room/session state. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md
+- cloudflare-durable-objects [upstream; check-host] — Durable Objects: Coordinate persistent room/session state. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md
 
-- cloudflare-agents-sdk [upstream] — Cloudflare Agents SDK: Build stateful Cloudflare Agents SDK apps. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/agents-sdk/SKILL.md
+- cloudflare-agents-sdk [upstream; check-host] — Cloudflare Agents SDK: Build stateful Cloudflare Agents SDK apps. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/agents-sdk/SKILL.md
 
-- cloudflare-platform [upstream] — Cloudflare platform: Select appropriate Cloudflare services for an existing project. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare/SKILL.md
+- cloudflare-platform [upstream; check-host] — Cloudflare platform: Select appropriate Cloudflare services for an existing project. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare/SKILL.md
 
-- cloudflare-one [upstream] — Cloudflare One: Review or configure access policies for a private preview. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-one/SKILL.md
+- cloudflare-one [upstream; check-host] — Cloudflare One: Review or configure access policies for a private preview. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-one/SKILL.md
 
-- cloudflare-email-service [upstream] — Cloudflare email service: Implement authorized email routing or delivery integrations. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-email-service/SKILL.md
+- cloudflare-email-service [upstream; check-host] — Cloudflare email service: Implement authorized email routing or delivery integrations. Source: https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-email-service/SKILL.md
 
-- anthropic-frontend-design [upstream] — Frontend design: Develop distinctive interfaces suited to the subject rather than generic templates. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md
+- anthropic-frontend-design [upstream; check-host] — Frontend design: Develop distinctive interfaces suited to the subject rather than generic templates. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md
 
-- anthropic-webapp-testing [upstream] — Web app testing: Reproduce local UI regressions in Playwright. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md
+- anthropic-webapp-testing [upstream; check-host] — Web app testing: Reproduce local UI regressions in Playwright. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md
 
-- anthropic-web-artifacts-builder [upstream] — Web artifacts builder: Prototype multi-view interactive HTML artifacts. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder/SKILL.md
+- anthropic-web-artifacts-builder [upstream; check-host] — Web artifacts builder: Prototype multi-view interactive HTML artifacts. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder/SKILL.md
 
-- anthropic-brand-guidelines [upstream] — Anthropic brand guidelines: Use Anthropic's own brand colors/type only when requested. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/SKILL.md
+- anthropic-brand-guidelines [upstream; check-host] — Anthropic brand guidelines: Use Anthropic's own brand colors/type only when requested. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/SKILL.md
 
-- marketing-seo-audit [upstream] — SEO audit: Investigate indexing, canonical URLs and search visibility. Source: https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md
+- marketing-seo-audit [upstream; check-host] — SEO audit: Investigate indexing, canonical URLs and search visibility. Source: https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md
 
-- vercel-react-best-practices [upstream] — React best practices: Review React/Next.js rendering and data-fetching bottlenecks. Source: https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md
+- vercel-react-best-practices [upstream; check-host] — React best practices: Review React/Next.js rendering and data-fetching bottlenecks. Source: https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md
 
-- vercel-composition-patterns [upstream] — Composition patterns: Improve composable React components and reduce prop complexity. Source: https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md
+- vercel-composition-patterns [upstream; check-host] — Composition patterns: Improve composable React components and reduce prop complexity. Source: https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md
 
-- impeccable [upstream] — Impeccable: Polish hierarchy, interaction feedback, transitions and visual design. Source: https://github.com/pbakaus/impeccable/blob/5b8a57f563a217cdae9328ffe7adaae972be7b5c/.agents/skills/impeccable/SKILL.md
+- impeccable [upstream; check-host] — Impeccable: Polish hierarchy, interaction feedback, transitions and visual design. Source: https://github.com/pbakaus/impeccable/blob/5b8a57f563a217cdae9328ffe7adaae972be7b5c/.agents/skills/impeccable/SKILL.md
 
-- vercel-web-design-guidelines [upstream] — Web design guidelines: Review interface accessibility, keyboard behavior and UI consistency. Source: https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md
+- vercel-web-design-guidelines [upstream; check-host] — Web design guidelines: Review interface accessibility, keyboard behavior and UI consistency. Source: https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md
 
-- android-testing-setup [upstream] — Android testing setup: Set up Android unit and UI test harnesses. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/testing/testing-setup/SKILL.md
+- android-testing-setup [upstream; check-host] — Android testing setup: Set up Android unit and UI test harnesses. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/testing/testing-setup/SKILL.md
 
-- android-adaptive [upstream] — Adaptive Jetpack Compose: Design for tablet, foldable and phone configurations. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/adaptive/SKILL.md
+- android-adaptive [upstream; check-host] — Adaptive Jetpack Compose: Design for tablet, foldable and phone configurations. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/adaptive/SKILL.md
 
-- android-compose-performance [upstream] — Jetpack Compose performance: Profile recomposition and scrolling jank. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/jetpack-compose-performance/SKILL.md
+- android-compose-performance [upstream; check-host] — Jetpack Compose performance: Profile recomposition and scrolling jank. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/jetpack-compose/jetpack-compose-performance/SKILL.md
 
-- android-anr-audit [upstream] — Android ANR audit: Diagnose application-not-responding traces. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/performance/anr-audit-and-fix/SKILL.md
+- android-anr-audit [upstream; check-host] — Android ANR audit: Diagnose application-not-responding traces. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/performance/anr-audit-and-fix/SKILL.md
 
-- android-permissions [upstream] — Android permissions security: Review application manifest and exported component permissions. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/security/android-permissions-security/SKILL.md
+- android-permissions [upstream; check-host] — Android permissions security: Review application manifest and exported component permissions. Source: https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/security/android-permissions-security/SKILL.md
 
-- supabase-postgres [upstream] — Supabase Postgres best practices: Review SQL schemas, indexes and query planning. Source: https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices/SKILL.md
+- supabase-postgres [upstream; check-host] — Supabase Postgres best practices: Review SQL schemas, indexes and query planning. Source: https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices/SKILL.md
 
-- supabase-platform [upstream] — Supabase: Work with Auth, Storage, Realtime or Edge Functions. Source: https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase/SKILL.md
+- supabase-platform [upstream; check-host] — Supabase: Work with Auth, Storage, Realtime or Edge Functions. Source: https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase/SKILL.md
 
-- superpowers-systematic-debugging [upstream] — Systematic debugging: Reproduce and establish cause before changing code. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md
+- superpowers-systematic-debugging [upstream; check-host] — Systematic debugging: Reproduce and establish cause before changing code. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md
 
-- superpowers-tdd [upstream] — Test-driven development: Create a failing regression/feature test before a repair. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md
+- superpowers-tdd [upstream; check-host] — Test-driven development: Create a failing regression/feature test before a repair. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md
 
-- superpowers-code-review [upstream] — Requesting code review: Review implementation versus requirements before merge. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md
+- superpowers-code-review [upstream; check-host] — Requesting code review: Review implementation versus requirements before merge. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md
 
-- superpowers-git-worktrees [upstream] — Using Git worktrees: Isolate concurrent work without switching a user's current branch. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md
+- superpowers-git-worktrees [upstream; check-host] — Using Git worktrees: Isolate concurrent work without switching a user's current branch. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md
 
-- superpowers-verification [upstream] — Verification before completion: Substantiate completion with fresh relevant checks. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md
+- superpowers-verification [upstream; check-host] — Verification before completion: Substantiate completion with fresh relevant checks. Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md
 
-- anthropic-mcp-builder [upstream] — MCP builder: Design authorized service integrations through MCP tools. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md
+- anthropic-mcp-builder [upstream; check-host] — MCP builder: Design authorized service integrations through MCP tools. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md
 
-- anthropic-skill-creator [upstream] — Skill creator: Design and evaluate a reusable agent skill. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md
+- anthropic-skill-creator [upstream; check-host] — Skill creator: Design and evaluate a reusable agent skill. Source: https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md
 
-- copilot-api-breaking-changes [upstream] — API breaking change detector: Review C# Web API and DTO changes against JS/TS consumers. Source: https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/api-breaking-change-detector/SKILL.md
+- copilot-api-breaking-changes [upstream; check-host] — API breaking change detector: Review C# Web API and DTO changes against JS/TS consumers. Source: https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/api-breaking-change-detector/SKILL.md
 
-- copilot-architecture-blueprint [upstream] — Architecture blueprint generator: Map the existing architecture into useful maintainable documentation. Source: https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/architecture-blueprint-generator/SKILL.md
+- copilot-architecture-blueprint [upstream; check-host] — Architecture blueprint generator: Map the existing architecture into useful maintainable documentation. Source: https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/architecture-blueprint-generator/SKILL.md

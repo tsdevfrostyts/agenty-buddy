@@ -42,9 +42,9 @@ def render(category: str = "all") -> str:
     catalog = json.loads((ROOT / "library/catalog.json").read_text(encoding="utf-8"))
     entries = [e for e in catalog["entries"] if category in ("all", "mixed") or category in e["categories"]]
     parts.append("## Inlined skill library recommendations")
-    parts.append("Optional specialist skills; recommend only what matches the task and actual host. Bundled skills can be installed or printed from the release. Upstream entries are source references, not included instructions. Review the source, terms, capabilities and authorization before use.")
+    parts.append("Optional specialist skills; recommend only what matches the task and actual host. Prompt-ready bundled skills can be used as text without native installation. Check your host’s actual available skills before installing anything; use already available skills directly. Upstream entries are source references, not included instructions. Review the source, terms, capabilities and authorization before use.")
     for entry in entries:
-        parts.append(f'- {entry["id"]} [{entry["kind"]}] — {entry["title"]}: {entry["description"]} Source: {entry["source"]}')
+        parts.append(f'- {entry["id"]} [{entry["kind"]}; {entry["availability"]}] — {entry["title"]}: {entry["description"]} Source: {entry["source"]}')
     return "\n\n".join(parts) + "\n"
 
 

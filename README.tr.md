@@ -23,12 +23,14 @@ Claude Code, Grok Build (Agent SDK/bot dahil), Gemini CLI, Copilot, Codex ve di�
 
 ```sh
 agenty-buddy library list
+agenty-buddy library list --ready
+agenty-buddy library status --agent claude --scope project --ready
 agenty-buddy library recommend --category mobile --query "android compose performans"
 agenty-buddy library show android-compose-performance
 agenty-buddy library install agenty-mobile-lifecycle --agent claude
 ```
 
-Yerleşik skill'ler yalnız seçildiğinde kurulur. Harici kaynaklar, doğrulanmış commit ve lisans bağlantılarıyla önerilir; üçüncü taraf içerikleri paketlenmez veya otomatik indirilmez. Ana ajan uygun olanları göreve göre önerir.
+`--ready` kurulum gerektirmeyen hazır prompt'ları gösterir; `status` bilinen yerel yollarda bulunan skill'leri de belirtir. Gerçek etkinliği kullandığın ajanda doğrula; zaten kullanılabilen skill'i tekrar kurmana gerek yok. Yerleşik skill'ler yalnız seçildiğinde kurulur. Harici kaynaklar, doğrulanmış commit ve lisans bağlantılarıyla önerilir; üçüncü taraf içerikleri paketlenmez veya otomatik indirilmez. Ana ajan uygun olanları göreve göre önerir.
 
 ## Ajan seçimi
 

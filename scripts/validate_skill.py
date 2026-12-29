@@ -106,6 +106,9 @@ try:
         for field in ("title", "description", "note", "license", "skillName"):
             if not entry.get(field):
                 errors.append("Missing field " + field + ": " + ident)
+        expected_availability = "prompt-ready" if entry.get("kind") == "bundled" else "check-host"
+        if entry.get("availability") != expected_availability:
+            errors.append("Invalid readiness label: " + ident)
         if entry.get("kind") == "bundled":
             bundled.add(ident)
             expected = "library/bundled/" + ident

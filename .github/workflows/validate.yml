@@ -22,3 +22,66 @@ jobs:
       - run: npm test
       - run: npm pack
       - run: npm exec --yes --offline --package=./agenty-buddy-1.1.0.tgz -- agenty-buddy --version
+  # Explicit one-version release gate; ordinary pushes never publish.
+  release-v1-1-0:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'tsdevfrostyts/agenty-buddy' && contains(github.event.head_commit.message, '[publish-v1.1.0]')
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(node -p "require('./package.json').version")" = "1.1.0"
+          out="$RUNNER_TEMP/agenty-v1-1-0"
+          mkdir -p "$out"
+          git archive --format=zip --prefix=agenty-buddy/ --output="$out/agenty-buddy-v1.1.0.zip" "$GITHUB_SHA"
+          git diff --exit-code
+          npm pack --pack-destination "$out"
+          cd "$out"
+          sha256sum agenty-buddy-v1.1.0.zip agenty-buddy-1.1.0.tgz > SHA256SUMS.txt
+          python - <<'PY'
+          import zipfile, tarfile
+          with zipfile.ZipFile('agenty-buddy-v1.1.0.zip') as z:
+              assert z.testzip() is None
+              assert all(n.startswith('agenty-buddy/') and '..' not in n.split('/') for n in z.namelist())
+          with tarfile.open('agenty-buddy-1.1.0.tgz') as t:
+              files = t.getmembers()
+              assert all(m.isfile() and m.name.startswith('package/') and '..' not in m.name.split('/') for m in files)
+              assert len([m for m in files if m.name.startswith('package/library/bundled/') and m.name.endswith('/SKILL.md')]) == 12
+              assert all(not any(x in m.name for x in ('.npmrc','.env','__pycache__','node_modules','.git/')) for m in files)
+          PY
+      - name: Publish approved version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/agenty-v1-1-0"
+          if gh release view v1.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing replacement' >&2
+            exit 1
+          fi
+          cat > "$out/notes.md" <<'NOTES'
+          Agenty Buddy v1.1.0 adds 12 original prompt-ready/installable skills, 33 pinned upstream recommendations, 26 categories, bilingual keyword recommendations, and local readiness checks. Upstream content is not bundled or installed automatically.
+
+          Download the ZIP, npm-compatible TGZ, and SHA256SUMS.txt. Run with Node.js 20 or later:
+
+          ```sh
+          npx --yes --allow-remote=root --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.1.0/agenty-buddy-1.1.0.tgz -- agenty-buddy library list --ready
+          npx --yes --allow-remote=root --package=https://github.com/tsdevfrostyts/agenty-buddy/releases/download/v1.1.0/agenty-buddy-1.1.0.tgz -- agenty-buddy library recommend --category web --query "motion accessibility"
+          ```
+
+          npm 12 requires the command-scoped remote opt-in above; omit it on older npm versions, or verify and install a locally downloaded TGZ. This is a GitHub release, not an npm registry publication. Native agent activation must be verified in the target host.
+          NOTES
+          gh release create v1.1.0 "$out/agenty-buddy-v1.1.0.zip" "$out/agenty-buddy-1.1.0.tgz" "$out/SHA256SUMS.txt" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Agenty Buddy v1.1.0" --notes-file "$out/notes.md" --draft
+          test "$(gh release view v1.1.0 --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets | length')" = "3"
+          gh release edit v1.1.0 --repo "$GITHUB_REPOSITORY" --draft=false

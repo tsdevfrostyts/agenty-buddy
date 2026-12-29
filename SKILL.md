@@ -233,7 +233,7 @@ Use the [skill library](LIBRARY.md) and its [catalog](library/catalog.json) when
 | Git isolation, PR review, testing and release | Review gate, worktrees, verification-before-completion, release readiness, Wrangler when appropriate |
 | Creating reusable agent workflows | Skill creator and the Agenty Buddy compatibility guide |
 
-Offer two to four relevant choices with reasons and prerequisites, or continue with a clearly selected existing skill when it fits. Use the user's language. Prefer complementary skills over multiple competing general playbooks. If the task is simple or no specialist improves it, do the task normally. Never delay an unrelated small question with a library listing.
+Offer two to four relevant choices with reasons and prerequisites, or continue with a clearly selected existing skill when it fits. Label recommendations **available now** only when the actual host advertises/loads the skill; if already available, use it without reinstalling. Label bundled text **prompt-ready (no native skill installation)**; distinguish a local manifest found on disk from confirmed host activation. External entries absent from the host are **optional install after review**, not ready by default. The CLI status command is a local, read-only hint; cloud/host inventory is authoritative. Use the user's language. Prefer complementary skills over multiple competing general playbooks. If the task is simple or no specialist improves it, do the task normally. Never delay an unrelated small question with a library listing.
 
 ### Installation and use
 
